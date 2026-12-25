@@ -1,0 +1,437 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Dr.Paul Dog Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Dr.Paul vet-formulated soft chews for dogs. Calm, skin and coat, joints and itch relief. 100% natural, GMP and ISO certified.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Instrument+Serif:ital@1&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Concept: "Dog Lab". A night-shift supplement lab: ink-navy ground with film grain, the logo's lime as an acid signal colour, wide rounded display type, bento product grid, kinetic marquee. One committed dark look. */
+:root{
+  --ink:#06142a; --ink-2:#0b2142; --ink-3:#12305c; --brand:#002f5d;
+  --lime:#c6f432; --lime-dim:#9fc52a; --cream:#f5efe2; --cream-2:#e9e0cc; --yolk:#fdc830; --clay:#ff6b3d;
+  --text:#eef2f8; --soft:#a9b6cc; --hair:rgba(238,242,248,.12);
+  --disp:"Unbounded","Arial Black",system-ui,sans-serif;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Instrument Sans","Helvetica Neue",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--lime);color:var(--ink)}
+:focus-visible{outline:2px solid var(--lime);outline-offset:4px;border-radius:10px}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{margin:0;font-family:var(--disp);font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--lime)}
+.label{font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);display:inline-flex;gap:10px;align-items:center}
+.label::before{content:"";width:22px;height:2px;background:currentColor}
+
+.btn{--bg:var(--lime);--fg:var(--ink);position:relative;display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 10px 0 26px;border-radius:999px;background:var(--bg);color:var(--fg);font:700 15px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.btn .arr{width:38px;height:38px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;transition:transform .35s var(--ease)}
+.btn .arr svg{width:16px;height:16px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -10px rgba(198,244,50,.55)}
+.btn:hover .arr{transform:rotate(-45deg)}
+.btn.ghost{--bg:transparent;--fg:var(--text);box-shadow:inset 0 0 0 1.5px var(--hair);padding:0 26px}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--text)}
+
+.ribbon{font-size:12px;text-align:center;padding:7px 16px;color:var(--soft);border-bottom:1px solid var(--hair)}
+.ribbon a{color:var(--lime);font-weight:700;text-decoration:none}
+
+/* Floating nav */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ink)}
+.navbar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:20;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));margin-top:12px}
+.nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 22px;border-radius:999px;background:rgba(11,33,66,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid var(--hair);box-shadow:0 20px 50px -20px rgba(0,0,0,.6)}
+.nav .logo img{height:34px;width:auto}
+.nav ul{list-style:none;display:flex;gap:2px;margin:0 auto;padding:0}
+.nav ul a{display:block;padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;color:var(--soft);transition:color .2s,background-color .2s}
+.nav ul a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.cart{position:relative;display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 18px;border-radius:999px;border:0;background:var(--cream);color:var(--ink);font:700 14px var(--sans);cursor:pointer}
+.cart svg{width:18px;height:18px}
+.cart b{min-width:22px;height:22px;border-radius:11px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:12px;padding:0 6px;font-variant-numeric:tabular-nums}
+.cart.bump{animation:bump .5s var(--ease)}
+@keyframes bump{40%{transform:scale(1.12)}}
+.menu{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--hair);background:transparent;color:var(--text);cursor:pointer;place-items:center}
+.menu svg{width:20px;height:20px}
+.sheet{max-width:1100px;margin:8px auto 0;border-radius:28px;background:var(--ink-2);border:1px solid var(--hair);padding:10px}
+.sheet a{display:block;padding:16px 18px;font-family:var(--disp);font-size:20px;text-decoration:none;border-radius:18px}
+.sheet a:hover{background:rgba(255,255,255,.05)}
+
+/* Hero */
+.hero{position:relative;padding-block:56px 40px;isolation:isolate;overflow-x:clip}
+.hero::before{content:"";position:absolute;inset:-160px 0 0;z-index:-1;background:
+  radial-gradient(600px 400px at 78% 30%,rgba(198,244,50,.16),transparent 70%),
+  radial-gradient(700px 500px at 10% 80%,rgba(18,48,92,.9),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(46px,8.2vw,128px);line-height:.88;font-weight:900;text-transform:uppercase;letter-spacing:-.045em}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line span{display:inline-block;animation:rise 1s var(--ease) both}
+.hero h1 .line:nth-child(2) span{animation-delay:.08s}
+.hero h1 .line:nth-child(3) span{animation-delay:.16s}
+.hero h1 em.s{text-transform:none;font-size:1.08em;letter-spacing:-.02em}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.hero .sub{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;margin-top:36px;max-width:640px;animation:fade .9s .35s var(--ease) both}
+.hero .sub p{margin:0;color:var(--soft);font-size:18px}
+@keyframes fade{from{opacity:.001;transform:translateY(14px)}to{opacity:1;transform:none}}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;animation:fade .9s .45s var(--ease) both}
+
+.seal{width:118px;height:118px;flex:none;position:relative;display:grid;place-items:center}
+.seal svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.seal text{font:700 9.4px var(--sans);letter-spacing:.12em;fill:var(--text);text-transform:uppercase}
+.seal .core{width:52px;height:52px;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:var(--ink)}
+.seal .core svg{width:26px;height:26px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.stage{position:relative;animation:fade 1s .25s var(--ease) both}
+.stage .card{position:relative;border-radius:34px;background:var(--brand);overflow:hidden;transform:rotate(2.5deg);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,255,255,.08);transition:transform .6s var(--ease)}
+.stage:hover .card{transform:rotate(0deg) translateY(-4px)}
+.stage .card .head{display:flex;justify-content:space-between;align-items:flex-start;padding:26px 26px 0}
+.stage .num{font-family:var(--disp);font-weight:900;font-size:clamp(64px,7vw,104px);line-height:.85;color:var(--lime);letter-spacing:-.06em}
+.stage .num small{display:block;font:600 14px/1.35 var(--sans);letter-spacing:0;color:var(--soft);margin-top:12px;max-width:16ch}
+.stage .pill{font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.stage .card img{margin-top:18px;width:100%}
+.float{position:absolute;left:-28px;bottom:-26px;display:flex;align-items:center;gap:12px;padding:10px 18px 10px 10px;border-radius:999px;background:var(--cream);color:var(--ink);font-weight:700;font-size:14px;box-shadow:0 20px 40px -16px rgba(0,0,0,.6);transform:rotate(-3deg)}
+.float i{width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-style:normal}
+.float i svg{width:18px;height:18px}
+
+/* Marquee */
+.marquee{margin-top:72px;background:var(--lime);color:var(--ink);transform:rotate(-1.6deg);border-block:2px solid var(--ink);overflow:hidden}
+.track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.track span{font-family:var(--disp);font-weight:900;font-size:clamp(22px,3vw,40px);text-transform:uppercase;padding:14px 0;white-space:nowrap;display:flex;align-items:center}
+.track span::after{content:"";width:.6em;height:.6em;margin:0 .7em;background:var(--ink);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* Section heads */
+.sec{padding-block:120px 0}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-bottom:44px}
+.sec-head h2{font-size:clamp(34px,5.2vw,76px);line-height:.95;margin-top:16px;text-transform:uppercase;font-weight:900}
+.sec-head p{color:var(--soft);max-width:38ch;margin:0}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.tile{position:relative;border-radius:30px;background:var(--cream);color:var(--ink);overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.tile:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(198,244,50,.4)}
+.tile:nth-child(1){grid-column:span 7}
+.tile:nth-child(2){grid-column:span 5}
+.tile:nth-child(3){grid-column:span 5}
+.tile:nth-child(4){grid-column:span 7}
+.tile:nth-child(2),.tile:nth-child(3){grid-template-columns:1fr}
+.tile:nth-child(2) .pic,.tile:nth-child(3) .pic{aspect-ratio:16/11}
+.tile .pic{border-radius:22px;overflow:hidden;aspect-ratio:420/535;background:var(--cream-2)}
+.tile .pic img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.tile:nth-child(2) .pic img,.tile:nth-child(3) .pic img{object-position:center 30%}
+.tile:hover .pic img{transform:scale(1.05)}
+.tile .info{display:flex;flex-direction:column;gap:10px;padding:14px 12px 10px}
+.tile .idx{font-family:var(--disp);font-weight:900;font-size:14px;color:var(--ink);opacity:.45}
+.tile .for{align-self:flex-start;font:700 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--lime);padding:6px 11px;border-radius:999px}
+.tile h3{font-size:clamp(22px,2.3vw,32px);line-height:1;text-transform:uppercase;font-weight:900}
+.tile p{margin:0;color:#4a5262;font-size:15px}
+.tile .buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px dashed rgba(6,20,42,.2)}
+.price{display:flex;flex-direction:column;font-variant-numeric:tabular-nums}
+.price strong{font-family:var(--disp);font-size:26px;line-height:1;font-weight:700}
+.price s{font-size:13px;color:#6b7280;margin-top:4px}
+.price em{font-style:normal;color:#c2410c;font-weight:700;font-size:13px}
+.add{height:50px;padding:0 20px;border-radius:999px;border:0;background:var(--ink);color:var(--cream);font:700 14px var(--sans);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background-color .25s,color .25s,transform .25s var(--ease)}
+.add svg{width:16px;height:16px}
+.add:hover{background:var(--brand);transform:translateY(-2px)}
+.add.ok{background:var(--lime);color:var(--ink)}
+
+/* Standards */
+.std{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}
+.std li{display:grid;grid-template-columns:80px 90px 1fr auto;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--hair);transition:padding .4s var(--ease),background-color .4s}
+.std li:hover{padding-left:16px;background:linear-gradient(90deg,rgba(198,244,50,.06),transparent)}
+.std .n{font-family:var(--disp);font-weight:700;color:var(--soft);font-size:14px}
+.std img{width:64px;height:64px;object-fit:contain}
+.std b{font-family:var(--disp);font-weight:700;font-size:clamp(20px,2.6vw,36px);text-transform:uppercase;letter-spacing:-.02em}
+.std span{color:var(--soft);max-width:30ch;text-align:right}
+
+/* Story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.arch{position:relative;border-radius:999px 999px 34px 34px;background:radial-gradient(circle at 50% 30%,var(--ink-3),var(--ink-2));border:1px solid var(--hair);aspect-ratio:4/5;display:grid;place-items:end center;overflow:hidden}
+.arch img{width:96%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.arch .tag{position:absolute;top:28%;right:-6px;transform:rotate(8deg);background:var(--lime);color:var(--ink);font:700 13px var(--sans);padding:10px 16px;border-radius:999px}
+.story h2{font-size:clamp(34px,4.6vw,66px);line-height:.95;text-transform:uppercase;font-weight:900;margin-top:16px}
+.story p{color:var(--soft);font-size:18px;max-width:46ch;margin:22px 0 0}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px}
+.nums div{border:1px solid var(--hair);border-radius:22px;padding:18px}
+.nums b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(28px,3vw,42px);line-height:1;color:var(--lime)}
+.nums span{display:block;margin-top:8px;color:var(--soft);font-size:13.5px;font-weight:600}
+
+/* Reviews */
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{border-radius:30px;padding:clamp(26px,3vw,44px);background:var(--ink-2);border:1px solid var(--hair);display:flex;flex-direction:column;gap:22px}
+.q:nth-child(2){background:var(--yolk);color:var(--ink);border-color:transparent}
+.q .stars{display:flex;gap:4px;color:var(--lime)}
+.q:nth-child(2) .stars{color:var(--ink)}
+.q .stars svg{width:18px;height:18px}
+.q blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(26px,3vw,40px);line-height:1.1}
+.q footer{margin-top:auto;display:flex;align-items:center;gap:14px;font-size:14px}
+.q footer img{width:46px;height:58px;border-radius:12px;object-fit:cover}
+.q footer b{display:block;font-size:15px}
+.q footer span{opacity:.75}
+
+/* Journal */
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.post{text-decoration:none;border-radius:30px;background:var(--ink-2);border:1px solid var(--hair);overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--ease),border-color .3s}
+.post:hover{transform:translateY(-6px);border-color:rgba(198,244,50,.4)}
+.post .im{overflow:hidden;aspect-ratio:459/276}
+.post img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.post:hover img{transform:scale(1.06)}
+.post .t{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px}
+.post time{font:700 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.post h3{font-family:var(--sans);font-weight:700;font-size:21px;line-height:1.2;letter-spacing:-.01em}
+.post p{margin:0;color:var(--soft);font-size:15px}
+
+/* Offer */
+.offer{margin-top:120px;border-radius:40px;background:var(--lime);color:var(--ink);padding:clamp(28px,5vw,72px);position:relative;overflow:hidden}
+.offer .big{font-family:var(--disp);font-weight:900;font-size:clamp(84px,17vw,260px);line-height:.8;letter-spacing:-.07em;position:absolute;right:-.06em;bottom:-.12em;color:rgba(6,20,42,.08);pointer-events:none}
+.offer h2{font-size:clamp(34px,5vw,72px);line-height:.92;text-transform:uppercase;font-weight:900;max-width:12ch;position:relative}
+.offer h2 em.s{color:var(--ink)}
+.offer p{position:relative;font-size:18px;max-width:44ch;margin:18px 0 28px;font-weight:500}
+.offer form{position:relative;display:flex;gap:8px;max-width:560px;background:var(--ink);padding:6px;border-radius:999px}
+.offer label{flex:1;min-width:0;display:flex}
+.offer input{flex:1;min-width:0;border:0;background:transparent;color:var(--text);padding:0 20px;font:500 16px var(--sans);min-height:54px}
+.offer input::placeholder{color:var(--soft)}
+.offer input:focus{outline:none}
+.offer form:focus-within{outline:3px solid var(--ink);outline-offset:4px}
+.offer button{flex:none}
+.offer .msg{position:relative;min-height:24px;margin-top:14px;font-weight:700}
+
+/* Footer */
+.foot{padding-block:100px 28px}
+.foot .giant{font-family:var(--disp);font-weight:900;font-size:clamp(48px,13vw,210px);line-height:.85;letter-spacing:-.06em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(238,242,248,.22);white-space:nowrap;overflow:hidden}
+.foot .giant em{font-family:var(--serif);font-weight:400;-webkit-text-stroke:0;color:var(--lime);text-transform:none;letter-spacing:-.03em}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-top:56px;padding-top:40px;border-top:1px solid var(--hair);font-size:14.5px}
+.fgrid img{width:170px}
+.fgrid p{color:var(--soft);margin:14px 0 0;max-width:32ch}
+.fgrid h3{font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-bottom:14px}
+.fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.fgrid a{text-decoration:none}
+.fgrid a:hover{color:var(--lime)}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-top:48px;color:var(--soft);font-size:12.5px}
+.legal a{color:var(--lime);text-decoration:none;font-weight:700}
+
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;background:var(--cream);color:var(--ink);padding:14px 22px;border-radius:999px;font-weight:700;font-size:14px;transition:opacity .3s,transform .3s var(--ease);pointer-events:none;z-index:50;max-width:calc(100% - 32px);text-align:center;box-shadow:0 20px 40px -12px rgba(0,0,0,.6)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Scroll reveal: content is visible by default, browsers with view timelines get a gentle rise */
+@supports (animation-timeline: view()){
+  .reveal{animation:lift linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  @keyframes lift{from{transform:translateY(36px)}to{transform:none}}
+}
+
+@media (max-width:1020px){
+  .hero-grid,.story-grid{grid-template-columns:1fr}
+  .stage{max-width:560px}
+  .tile:nth-child(n){grid-column:span 12}
+  .std li{grid-template-columns:50px 70px 1fr}
+  .std span{grid-column:3;text-align:left}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .arch{max-width:460px}
+}
+@media (max-width:760px){
+  .nav ul{display:none}
+  .menu{display:grid}
+  .nav{padding-left:16px}
+  .nav .cart{margin-left:auto}
+  .cart .t{display:none}
+  .sec{padding-block:88px 0}
+  .sec-head{grid-template-columns:1fr}
+  .quotes,.posts{grid-template-columns:1fr}
+  .hero .sub{grid-template-columns:1fr}
+  .seal{width:96px;height:96px}
+  .float{left:12px}
+}
+@media (max-width:560px){
+  .tile{grid-template-columns:1fr}
+  .tile .pic{aspect-ratio:4/3}
+  .tile .pic img{object-position:center 25%}
+  .std li{grid-template-columns:48px 1fr;gap:6px 14px}
+  .std .n{display:none}
+  .std img{grid-row:span 2;width:48px;height:48px}
+  .std span{grid-column:2}
+  .nums{gap:8px}
+  .nums div{padding:14px 12px}
+  .fgrid{grid-template-columns:1fr}
+  .offer{border-radius:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+
+<div class="ribbon">Portfolio concept by <a href="https://nextbyt.uk" target="_blank" rel="noopener">NextByt</a>. A redesign demo, not a live store.</div>
+
+<div class="navbar">
+  <div class="nav">
+    <a class="logo" href="#top" aria-label="Dr.Paul home"><img src="img/logo-white.png" alt="Dr.Paul" width="400" height="155"></a>
+    <ul>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#standards">Standards</a></li>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#journal">Journal</a></li>
+    </ul>
+    <button class="cart" id="cart" type="button" aria-label="Basket, 0 items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="t">Basket</span><b id="count">0</b></button>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+  <nav class="sheet" id="sheet" aria-label="Mobile" hidden><a href="#shop">Shop</a><a href="#standards">Standards</a><a href="#story">Story</a><a href="#journal">Journal</a></nav>
+</div>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="h1"><span class="line"><span>Good dogs</span></span><span class="line"><span>deserve</span></span><span class="line"><span><em class="s">better.</em></span></span></h1>
+        <div class="sub">
+          <div class="seal" aria-hidden="true">
+            <svg class="ring" viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#c" textLength="286" lengthAdjust="spacing">Vet formulated · 100% natural · GMP ·</textPath></text></svg>
+            <div class="core"><svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6" cy="9" rx="2.2" ry="2.8"/><ellipse cx="10" cy="5.6" rx="2.2" ry="2.8"/><ellipse cx="14.4" cy="5.6" rx="2.2" ry="2.8"/><ellipse cx="18.4" cy="9" rx="2.2" ry="2.8"/><path d="M12.2 11.4c3 0 6.2 4.4 6.2 6.6 0 1.8-1.4 2.6-3 2.6-1.4 0-2.1-.8-3.2-.8s-1.8.8-3.2.8c-1.6 0-3-.8-3-2.6 0-2.2 3.2-6.6 6.2-6.6z"/></svg></div>
+          </div>
+          <p>Daily soft chews for calm, skin, joints and immunity. Vet formulated, made with clean natural ingredients, and tasty enough that your dog will think it's a treat.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn" href="#shop">Find their chew <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn ghost" href="#standards">Our standards</a>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="card">
+          <div class="head"><div class="num">7+<small>product lines for every stage of life</small></div><span class="pill">The range</span></div>
+          <img src="img/range.jpg" alt="The Dr.Paul range: hemp oil, calming, hip and joint, flea and tick, plaque off, probiotic chews and salmon oil" width="945" height="257">
+        </div>
+        <div class="float"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg></i>Money-back guarantee</div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="track">
+      <span>Calm</span><span>Hips &amp; joints</span><span>Skin &amp; coat</span><span>Itch relief</span><span>Digestion</span><span>Dental</span><span>Omega-3</span>
+      <span>Calm</span><span>Hips &amp; joints</span><span>Skin &amp; coat</span><span>Itch relief</span><span>Digestion</span><span>Dental</span><span>Omega-3</span>
+    </div></div>
+  </section>
+
+  <section class="sec wrap" id="shop" aria-labelledby="shopT">
+    <div class="sec-head reveal">
+      <div><span class="label">Shop by need</span><h2 id="shopT">Pick their <em class="s">mission.</em></h2></div>
+      <p>Four best sellers, one simple job each. All soft chews, all vet formulated.</p>
+    </div>
+    <div class="bento" id="bento"></div>
+  </section>
+
+  <section class="sec wrap" id="standards" aria-labelledby="stdT">
+    <div class="sec-head reveal">
+      <div><span class="label">Our standards</span><h2 id="stdT">Trust before <em class="s">the price tag.</em></h2></div>
+      <p>Five promises behind every tub, so you never have to guess what goes into your dog's bowl.</p>
+    </div>
+    <ol class="std">
+      <li class="reveal"><span class="n">01</span><img src="img/trust1.png" alt="" width="190" height="195"><b>100% natural</b><span>Made using only natural ingredients.</span></li>
+      <li class="reveal"><span class="n">02</span><img src="img/trust2.png" alt="" width="200" height="195"><b>GMP certified</b><span>Made in a GMP certified facility.</span></li>
+      <li class="reveal"><span class="n">03</span><img src="img/trust3.png" alt="" width="200" height="195"><b>ISO certified</b><span>Quality managed to ISO standards.</span></li>
+      <li class="reveal"><span class="n">04</span><img src="img/trust4.png" alt="" width="200" height="195"><b>Vet formulated</b><span>Developed with vets, recommended by vets.</span></li>
+      <li class="reveal"><span class="n">05</span><img src="img/trust5.png" alt="" width="190" height="195"><b>Money back</b><span>Not happy? You get your money back.</span></li>
+    </ol>
+  </section>
+
+  <section class="sec wrap story" id="story" aria-labelledby="storyT">
+    <div class="story-grid">
+      <div class="arch reveal"><img src="img/about-cut.png" alt="A basenji raising one paw as if waving hello" width="605" height="590" loading="lazy"><span class="tag">Hi, I'm a good boy</span></div>
+      <div class="reveal">
+        <span class="label">About Dr.Paul</span>
+        <h2 id="storyT">Wellness that <em class="s">wags tails.</em></h2>
+        <p>It started with a simple belief: dogs deserve better. Our mission is to support lifelong health and happiness for every dog, through trusted, natural wellness products.</p>
+        <div class="nums"><div><b>7+</b><span>Product lines</span></div><div><b>100%</b><span>Natural ingredients</span></div><div><b>GMP</b><span>Certified making</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="revT">
+    <div class="sec-head reveal"><div><span class="label">Reviews</span><h2 id="revT">Tails <em class="s">don't lie.</em></h2></div></div>
+    <div class="quotes">
+      <article class="q reveal"><div class="stars" aria-label="Rated 5 out of 5"></div><blockquote>"These calming chews work great! They help my dog stay relaxed and reduce anxiety. He loves the taste too."</blockquote><footer><img src="img/p1.jpg" alt="" width="46" height="58" loading="lazy"><span><b>Sophie Williams</b><span>Calming Soft Chews · 20 May 2025</span></span></footer></article>
+      <article class="q reveal"><div class="stars" aria-label="Rated 5 out of 5"></div><blockquote>"These chews keep fleas and ticks away and help his skin. He loves the taste too!"</blockquote><footer><img src="img/p2.jpg" alt="" width="46" height="58" loading="lazy"><span><b>James Harper</b><span>Flea and Tick Chews · 8 May 2025</span></span></footer></article>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="journal" aria-labelledby="jT">
+    <div class="sec-head reveal"><div><span class="label">Journal</span><h2 id="jT">Notes from <em class="s">the dog park.</em></h2></div><a class="btn ghost" href="#journal">All articles</a></div>
+    <div class="posts">
+      <a class="post reveal" href="#journal"><div class="im"><img src="img/blog1.jpg" alt="A dog leaping high over a green field" width="459" height="276" loading="lazy"></div><div class="t"><time datetime="2025-12-11">11 Dec 2025</time><h3>How to keep your dog active and pain-free</h3><p>Low-impact exercise and joint support that protects hips for years.</p></div></a>
+      <a class="post reveal" href="#journal"><div class="im"><img src="img/blog2.jpg" alt="An older woman shaking paws with a fluffy dog" width="458" height="276" loading="lazy"></div><div class="t"><time datetime="2025-10-30">30 Oct 2025</time><h3>Caring for senior dogs: how supplements help</h3><p>As dogs age, their needs change. Here's how to keep them strong and mobile.</p></div></a>
+      <a class="post reveal" href="#journal"><div class="im"><img src="img/blog3.jpg" alt="A woman and her dog on an autumn woodland path" width="458" height="276" loading="lazy"></div><div class="t"><time datetime="2025-10-23">23 Oct 2025</time><h3>The ultimate guide for every UK dog owner</h3><p>Nutrition, mental care and natural support, all in one place.</p></div></a>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="offT">
+    <div class="offer reveal">
+      <div class="big" aria-hidden="true">15%</div>
+      <h2 id="offT">Join the pack, <em class="s">save 15%.</em></h2>
+      <p>New launches, care tips and members-only offers. Your code lands straight in your inbox.</p>
+      <form id="sub" novalidate>
+        <label for="email"><span class="sr">Email address</span><input id="email" type="email" placeholder="you@email.com" autocomplete="email" required></label>
+        <button class="btn" type="submit" style="--bg:var(--lime);--fg:var(--ink)">Get my code <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+      </form>
+      <div class="msg" id="msg" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <div class="giant" aria-hidden="true">Treat · Groom · <em>Love</em></div>
+  <div class="fgrid">
+    <div><img src="img/logo-white.png" alt="Dr.Paul, Treat Groom Love" width="400" height="155" loading="lazy"><p>Vet formulated, natural supplements for happier, healthier dogs.</p></div>
+    <div><h3>Shop</h3><ul><li><a href="#shop">Calm</a></li><li><a href="#shop">Skin &amp; coat</a></li><li><a href="#shop">Hips &amp; joints</a></li><li><a href="#shop">Itch relief</a></li></ul></div>
+    <div><h3>Help</h3><ul><li><a href="#top">FAQ</a></li><li><a href="#top">Delivery</a></li><li><a href="#top">Returns</a></li><li><a href="#top">Contact</a></li></ul></div>
+    <div><h3>Dr.Paul</h3><ul><li><a href="#story">Story</a></li><li><a href="#standards">Standards</a></li><li><a href="#journal">Journal</a></li></ul></div>
+  </div>
+  <div class="legal"><span>Dr.Paul is a registered trademark. Concept shown for portfolio purposes.</span><span>Redesign by <a href="https://nextbyt.uk" target="_blank" rel="noopener">NextByt</a></span></div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var star='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>';
+  document.querySelectorAll('.stars').forEach(function(s){s.innerHTML=star.repeat(5)});
+  var items=[
+    {img:"img/p1.jpg",for:"Calm",name:"Calming Soft Chews",copy:"Helps reduce stress, anxiety and hyperactivity, for fireworks, vet trips and busy days.",was:29.99,now:19.99,alt:"Calming soft chews tub"},
+    {img:"img/p2.jpg",for:"Skin & coat",name:"Flea & Tick Chews",copy:"Natural protection with skin, coat and immune support.",was:29.99,now:19.99,alt:"Flea and tick soft chews tub"},
+    {img:"img/p3.jpg",for:"Joints",name:"Hip & Joint Chews",copy:"Supports mobility, flexibility and joint comfort.",was:29.99,now:19.99,alt:"Hip and joint soft chews tub"},
+    {img:"img/p4.jpg",for:"Itch relief",name:"Itch-Relief Chews",copy:"Soothes itching, scratching, licking, chewing and biting, with immune support.",was:29.99,now:23.99,alt:"Itch relief chews showing a small dog and the symptoms it helps with"}
+  ];
+  var plus='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>';
+  var tick='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>';
+  var b=document.getElementById('bento');
+  b.innerHTML=items.map(function(p,i){
+    var save=Math.round((1-p.now/p.was)*100);
+    return '<article class="tile reveal"><div class="pic"><img src="'+p.img+'" alt="'+p.alt+'" width="420" height="535" loading="lazy"></div>'+
+      '<div class="info"><span class="idx">0'+(i+1)+' / 04</span><span class="for">'+p.for+'</span><h3>'+p.name+'</h3><p>'+p.copy+'</p>'+
+      '<div class="buy"><div class="price"><strong>£'+p.now.toFixed(2)+'</strong><span><s><span class="sr">Was </span>£'+p.was.toFixed(2)+'</s> <em>Save '+save+'%</em></span></div>'+
+      '<button class="add" type="button" data-i="'+i+'" aria-label="Add '+p.name+' to basket">'+plus+'Add</button></div></div></article>';
+  }).join('');
+  var n=0,cart=document.getElementById('cart'),count=document.getElementById('count'),toast=document.getElementById('toast'),t;
+  function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('show')},2400)}
+  b.addEventListener('click',function(e){
+    var btn=e.target.closest('.add');if(!btn)return;
+    n++;count.textContent=n;cart.setAttribute('aria-label','Basket, '+n+(n===1?' item':' items'));
+    cart.classList.remove('bump');void cart.offsetWidth;cart.classList.add('bump');
+    btn.innerHTML=tick+'Added';btn.classList.add('ok');setTimeout(function(){btn.innerHTML=plus+'Add';btn.classList.remove('ok')},1400);
+    say(items[btn.dataset.i].name+' added. Demo store, so checkout is off.');
+  });
+  var menu=document.getElementById('menu'),sheet=document.getElementById('sheet');
+  function setM(o){sheet.hidden=!o;menu.setAttribute('aria-expanded',String(o));menu.setAttribute('aria-label',o?'Close menu':'Open menu')}
+  menu.addEventListener('click',function(){setM(sheet.hidden)});
+  sheet.addEventListener('click',function(e){if(e.target.tagName==='A')setM(false)});
+  var f=document.getElementById('sub'),em=document.getElementById('email'),msg=document.getElementById('msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())){msg.textContent='Enter an email address like name@example.com.';em.focus();return}
+    msg.textContent='Welcome to the pack. In the live store, your 15% code would arrive by email.';f.reset();
+  });
+})();
+</script>
+
+</body></html>

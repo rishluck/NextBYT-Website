@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Obsidian Detail Co</title>
+<meta name="claude:search" content="A cinematic one-page website concept for a car detailing studio. Scrolling plays a cinematic film where a muddy black SUV turns mirror-gloss clean as a hexagon light ceiling switches on, followed by a drag before and after slider, detail gallery, ceramic benefits, services, prices, process, FAQ, gift vouchers and a booking form. Dark, premium automotive style, like viral interactive websites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#08090a;--panel:#111316;--line:#23262b;--ink:#f2f3f5;--mute:#9aa0a8;--red:#e3262f;--ice:#dfe9f5}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;line-height:.95;margin:0;letter-spacing:.005em}
+a{color:inherit}
+.band{padding-block:clamp(56px,8vw,110px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid #ffffff40}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.rv.l{transform:translateX(-50px)}.rv.r{transform:translateX(50px)}.rv.z{transform:scale(.94)}
+.rv.l.in,.rv.r.in,.rv.z.in{transform:none}
+.par{will-change:transform}
+.steps::before{transform-origin:left;transform:scaleX(var(--p,1));transition:transform .2s linear}
+@media(max-width:760px){.steps::before{transform-origin:top;transform:scaleY(var(--p,1))}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}}
+
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);padding-top:calc(14px + env(safe-area-inset-top,0px));background:#08090acc;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff14}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:24px;text-decoration:none}
+.logo i{width:22px;height:22px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:var(--ice)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;color:#d5d9df}
+nav ul a{text-decoration:none}nav ul a:hover{color:var(--ink)}
+@media(max-width:760px){nav ul{display:none}nav .btn{min-height:42px;padding:0 16px;font-size:14px}}
+</style>
+<nav>
+  <a class="logo" href="#top"><i></i>Obsidian</a>
+  <ul><li><a href="#ba">Before and after</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li><li><a href="#book">Book</a></li></ul>
+  <a class="btn" href="#book">Book a detail</a>
+</nav>
+
+<style>
+#top{position:relative;height:520vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 80% at 50% 10%,#1a1d22,#08090a 60%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .8s}
+.stage{background:#07080a url(poster.jpg) center/cover no-repeat}
+.ready #gl{opacity:1}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(130% 95% at 50% 45%,transparent 55%,#000000b0),linear-gradient(transparent 55%,#000000c0)}
+.ch{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:clamp(90px,14vh,150px);max-width:620px;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s;pointer-events:none}
+.ch.on{opacity:1;transform:none;pointer-events:auto}
+.ch.r{left:auto;text-align:right}
+.ch h1,.ch h2{font-size:clamp(54px,10vw,132px);text-transform:uppercase;text-shadow:0 6px 40px #000}
+.ch h2 em{font-style:normal;color:var(--ice)}
+.ch p{font-size:clamp(16px,1.6vw,19px);color:#d5d9df;max-width:46ch;margin:18px 0 0;text-shadow:0 2px 18px #000}
+.ch.r p{margin-left:auto}
+.ch .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ch.r .row{justify-content:flex-end}
+.meter{position:absolute;right:max(5vw,16px);top:calc(96px + env(safe-area-inset-top,0px));width:min(280px,48vw);font-size:13px;color:#d5d9df;background:#08090ab3;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #ffffff1a;border-radius:14px;padding:12px 14px}
+.meter b{display:flex;justify-content:space-between;font-weight:500;margin-bottom:8px}
+.meter .bar{height:4px;background:#ffffff1f;border-radius:4px;overflow:hidden}
+.meter .bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#6b6f76,var(--ice))}
+.hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:13px;color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:8px;transition:opacity .4s}
+.hint i{width:1px;height:34px;background:linear-gradient(var(--ice),transparent);animation:drip 1.6s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(1);opacity:0}}
+.load{position:absolute;inset:0;display:grid;place-items:start center;padding-top:calc(120px + env(safe-area-inset-top,0px));font-size:14px;color:var(--mute);transition:opacity .6s;pointer-events:none}
+.fallback .load{display:none}
+</style>
+<section id="top">
+  <div class="stage">
+    <canvas id="gl" aria-label="A dirty black SUV turning clean and glossy under a hexagon light ceiling"></canvas>
+    <div class="vig"></div>
+    <div class="load" id="load">Loading 0%</div>
+    <div class="meter" aria-hidden="true"><b><span>Finish</span><span id="fin">Dull</span></b><div class="bar"><span id="bar"></span></div></div>
+
+    <div class="ch on" data-a="0" data-b=".17">
+      <h1>Bring it<br>dirty.</h1>
+      <p>Hand finish car detailing, paint correction and ceramic coating. Scroll to watch the shine come back.</p>
+      <div class="row"><a class="btn" href="#book">Book a detail</a><a class="btn ghost" href="#services">See services</a></div>
+    </div>
+    <div class="ch r" data-a=".22" data-b=".42">
+      <h2>Look<br><em>closer.</em></h2>
+      <p>Every panel is snow foamed, decontaminated, clayed and machine polished by hand. No brushes, no shortcuts.</p>
+    </div>
+    <div class="ch" data-a=".48" data-b=".68">
+      <h2>Swirls<br><em>gone.</em></h2>
+      <p>Multi-stage paint correction lifts the marks a car wash leaves behind, then ceramic protection locks the gloss in.</p>
+    </div>
+    <div class="ch r" data-a=".76" data-b="1.1">
+      <h2>Keys back.<br><em>Jaw drops.</em></h2>
+      <p>Collected dull. Handed back like the day it left the showroom.</p>
+      <div class="row"><a class="btn" href="#book">Book your detail</a></div>
+    </div>
+    <div class="hint" id="hint">Scroll<i></i></div>
+  </div>
+</section>
+
+<style>
+#ba{background:var(--bg)}
+.cmp{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/9;max-height:78vh;width:100%;background:#000;user-select:none;touch-action:pan-y;border:1px solid var(--line)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.cmp .top{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .h{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.cmp .h b{position:absolute;top:50%;left:50%;width:54px;height:54px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;color:#08090a;display:grid;place-items:center;font-size:20px;box-shadow:0 6px 30px #0009}
+.cmp .lb{position:absolute;bottom:16px;font-size:13px;font-weight:700;background:#000a;padding:6px 12px;border-radius:99px}
+.cmp .lb.a{left:16px}.cmp .lb.b{right:16px}
+#cmpr{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+@media(max-width:600px){.cmp{aspect-ratio:4/5}}
+</style>
+<section class="band" id="ba">
+  <div class="wrap">
+    <div class="head"><h2>Drag it. See the difference.</h2><p>Same car, same studio, same light. Left is how it arrived, right is how it leaves after a full enhancement detail.</p></div>
+    <div class="cmp" id="cmp">
+      <img src="img/dirty.webp" alt="The black SUV arriving covered in mud and dust">
+      <img class="top" src="img/clean.webp" alt="The same SUV after detailing, mirror-gloss black">
+      <div class="h"><b aria-hidden="true">&#8596;</b></div>
+      <span class="lb a">Before</span><span class="lb b">After</span>
+      <input type="range" id="cmpr" min="0" max="100" value="50" aria-label="Before and after slider">
+    </div>
+    <p class="note">Concept images made with AI for this site.</p>
+  </div>
+</section>
+
+<style>
+#services{background:var(--bg)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,5vw,56px)}
+.head h2{font-size:clamp(40px,6vw,76px);text-transform:uppercase}
+.head p{color:var(--mute);max-width:44ch;margin:0}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.svc>div{background:var(--panel);padding:28px 24px 30px;display:flex;flex-direction:column;gap:12px}
+.svc h3{font-size:30px;text-transform:uppercase}
+.svc .p{font-family:"Big Shoulders Display",sans-serif;font-size:54px;font-weight:800;line-height:1;color:var(--ice)}
+.svc .p small{font-family:Manrope,sans-serif;font-size:14px;font-weight:500;color:var(--mute);margin-right:6px}
+.svc ul{margin:4px 0 0;padding:0 0 0 18px;color:#c9ced5;font-size:15px}
+.svc .t{font-size:13px;color:var(--mute);margin-top:auto}
+.svc>div.hot{background:#1a0e10}
+.svc>div.hot .p{color:#fff}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;background:var(--red);padding:4px 10px;border-radius:99px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head"><h2>Pick your finish</h2><p>Four levels, from a proper weekly wash to a five-year ceramic shield. Every car is quoted after a quick look at the paint.</p></div>
+    <div class="svc" id="svc"></div>
+    <p class="note">Sample prices for this concept site.</p>
+  </div>
+</section>
+
+<style>
+#detail{background:var(--bg)}
+.gal{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:14px}
+.gal figure{margin:0;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.gal figure:first-child{grid-row:1/3}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/3}
+.gal figure:first-child img{aspect-ratio:auto;object-position:50% 50%}
+.gal2{grid-template-columns:1fr 1fr 1fr;margin-top:14px}.gal2 figure:first-child{grid-row:auto}.gal2 figure:first-child img{aspect-ratio:4/3;object-position:50% 50%}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 18px;background:linear-gradient(transparent,#000d)}
+.gal figcaption b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:28px;text-transform:uppercase;line-height:1}
+.gal figcaption span{font-size:14px;color:#c9ced5}
+@media(max-width:700px){.gal{grid-template-columns:minmax(0,1fr)}.gal figure:first-child{grid-row:auto}.gal figure:first-child img{aspect-ratio:4/3}}
+.cer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(56px,8vw,100px)}
+.cer img{width:100%;border-radius:18px;border:1px solid var(--line);display:block}
+.cer h2{font-size:clamp(40px,6vw,72px);text-transform:uppercase}
+.cer ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.cer li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;color:#c9ced5}
+.cer li i{width:22px;height:22px;margin-top:2px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:var(--ice)}
+.cer li b{color:var(--ink);display:block}
+@media(max-width:820px){.cer{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="detail">
+  <div class="wrap">
+    <div class="head"><h2>Every detail, by hand</h2><p>The parts a drive-through wash never reaches get the most time in our studio.</p></div>
+    <div class="gal">
+      <figure><img src="img/u-polish.webp" alt="A detailer machine polishing a car bonnet with an orbital polisher"><figcaption><b>Gloss enhancement</b><span>Machine polishing until the reflections are sharp edge to edge.</span></figcaption></figure>
+      <figure><img src="img/u-lights.webp" alt="A detailer cleaning a car headlight by hand"><figcaption><b>Lights and trim</b><span>Headlights, badges and grilles cleaned and dressed.</span></figcaption></figure>
+      <figure><img src="img/u-wheel.webp" alt="A gloved hand cleaning a tyre with a detailing brush"><figcaption><b>Wheels and arches</b><span>Wheels off the dirt, iron fallout removed, tyres dressed.</span></figcaption></figure>
+    </div>
+    <div class="gal gal2">
+      <figure><img src="img/before.webp" alt="A black SUV caked in mud and road grime" loading="lazy"><figcaption><b>How it arrives</b><span>Months of mud, salt and road film. We see it every week.</span></figcaption></figure>
+      <figure><img src="img/u-foam.webp" alt="A black car covered in thick snow foam" loading="lazy"><figcaption><b>Snow foam wash</b><span>Thick foam lifts the grime before a mitt ever touches the paint.</span></figcaption></figure>
+      <figure><img src="img/u-interior.webp" alt="A detailer brushing dust out of a car dashboard" loading="lazy"><figcaption><b>Interior deep clean</b><span>Vents, seams and dashboards brushed out, then seats and carpets shampooed.</span></figcaption></figure>
+    </div>
+    <div class="cer">
+      <img src="img/mud.webp" alt="Mud and road grime caked on a wheel and lower door">
+      <div>
+        <h2>Why ceramic?</h2>
+        <p style="color:var(--mute);margin:14px 0 0">British roads mean salt, mud and rain. A ceramic coating makes the paint harder for dirt to stick to, so every wash after is quicker.</p>
+        <ul>
+          <li><i></i><span><b>Water beads off</b>Rain and dirt slide away instead of drying on.</span></li>
+          <li><i></i><span><b>Easier washing</b>Mud rinses off without scrubbing the paint.</span></li>
+          <li><i></i><span><b>Deeper gloss</b>Locks in the finish from paint correction.</span></li>
+          <li><i></i><span><b>Long protection</b>Up to 5 years, depending on the coating chosen.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#process{background:#0d0f12;border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,var(--red),var(--ice))}
+.st{padding-right:24px;position:relative}
+.st b{display:grid;place-items:center;width:56px;height:56px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:var(--ink);color:#08090a;font-family:"Big Shoulders Display",sans-serif;font-size:24px;position:relative}
+.st h3{font-size:30px;text-transform:uppercase;margin:22px 0 8px}
+.st p{color:var(--mute);margin:0;font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:30px}.steps::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(var(--red),var(--ice))}.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 20px}.st h3{margin:8px 0 6px}.st p{grid-column:2}}
+</style>
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="head"><h2>How a detail runs</h2><p>Drop the car off in the morning, collect it the same day for most services. Ceramic coatings need an overnight cure.</p></div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+#faq{background:var(--bg)}
+#faq .wrap:not(.gw){display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+#faq h2{font-size:clamp(40px,6vw,72px);text-transform:uppercase}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:60px;font-weight:700;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--ice);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);margin:0 0 18px;max-width:60ch}
+.gift{margin-top:clamp(56px,8vw,100px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:clamp(24px,4vw,44px);border-radius:22px;background:linear-gradient(120deg,#1a0e10,#111316 60%);border:1px solid #3a1a1e}
+.gift h3{font-size:clamp(34px,5vw,56px);text-transform:uppercase}
+.gift p{color:#c9ced5;margin:10px 0 0;max-width:46ch}
+@media(max-width:820px){#faq .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="faq">
+  <div class="wrap">
+    <div><h2>Good to know</h2><p style="color:var(--mute)">Anything else, just ask when you book.</p></div>
+    <div id="qa"></div>
+  </div>
+  <div class="wrap gw"><div class="gift"><div><h3>Gift a detail</h3><p>Vouchers for any service, sent by email or as a printed card. A good present for anyone who loves their car.</p></div><a class="btn" href="#book">Ask about vouchers</a></div></div>
+</section>
+
+<style>
+#book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+#book h2{font-size:clamp(46px,7vw,92px);text-transform:uppercase}
+#book .lead{color:var(--mute);max-width:40ch}
+.facts{display:grid;gap:14px;margin-top:28px}
+.facts div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:14px;font-size:15px}
+.facts span{color:var(--mute)}
+form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
+label.w{grid-column:1/-1}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:#0b0c0e;border:1px solid #2c3036;border-radius:12px;min-height:50px;padding:0 14px;width:100%}
+form .btn{grid-column:1/-1;justify-content:center}
+#ok{grid-column:1/-1;margin:0;color:var(--ice);font-size:15px}
+@media(max-width:820px){#book .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Book your detail</h2>
+      <p class="lead">Tell us the car and what it needs. We reply with a time and a fixed price, usually the same day.</p>
+      <div class="facts">
+        <div><span>Studio hours</span><b>Mon to Sat, 8am to 6pm</b></div>
+        <div><span>Typical turnaround</span><b>Same day</b></div>
+        <div><span>Payment</span><b>On collection</b></div>
+      </div>
+    </div>
+    <form id="f">
+      <label>Your name<input id="n" name="name" autocomplete="name" required></label>
+      <label>Phone<input id="ph" name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Car make and model<input id="car" name="car" placeholder="e.g. BMW 3 Series"></label>
+      <label>Preferred date<input id="d" name="date" type="date"></label>
+      <label class="w">Service<select id="s" name="service"></select></label>
+      <button class="btn" type="submit">Request booking</button>
+      <p id="ok" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px) calc(28px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+footer a{color:var(--ink)}
+</style>
+<footer>
+  <span>Obsidian Detail Co is a concept website. Website design and build by <a href="https://nextbyt.uk">NextByt</a>.</span>
+  <span>Hero film made with AI for this concept. Detailing photos from Unsplash.</span>
+</footer>
+
+<script>
+{
+const svc=[
+ {n:"Maintenance wash",p:45,t:"1 to 2 hours",l:["Snow foam and two-bucket hand wash","Wheels, tyres and arches","Hand dry and glass"]},
+ {n:"Enhancement",p:180,t:"Half a day",l:["Full decontamination and clay","Single-stage machine polish","Sealant protection, 6 months"]},
+ {n:"Paint correction",p:350,t:"1 day",hot:1,l:["Two-stage cut and refine","Removes up to 85% of swirls","Paint depth readings on every panel"]},
+ {n:"Ceramic coating",p:499,t:"1 to 2 days",l:["Paint correction included","Ceramic coating on paint and wheels","Up to 5 years of protection"]}
+];
+document.getElementById('svc').innerHTML=svc.map(s=>`<div class="${s.hot?'hot':''}">${s.hot?'<span class="tag">Most booked</span>':''}<h3>${s.n}</h3><div class="p"><small>from</small>£${s.p}</div><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="t">${s.t}</div></div>`).join('');
+document.getElementById('s').innerHTML=svc.map(s=>`<option>${s.n} (from £${s.p})</option>`).join('')+'<option>Not sure yet</option>';
+const qa=[["How long does a detail take?","A maintenance wash takes 1 to 2 hours. Enhancement details take half a day, paint correction a full day, and ceramic coatings need the car overnight to cure."],["Do I need to book in advance?","Yes. Studio space is limited, so book a few days ahead. Weekends fill up first."],["Can you remove scratches?","Paint correction removes swirls and light scratches in the clear coat. Deep scratches through to the base colour need a body shop, and we will tell you honestly before we start."],["Is ceramic coating worth it?","If you keep your car for a few years, usually yes. It protects the paint, keeps it glossy and makes washing much quicker."],["How do I pay?","Card or bank transfer on collection, once you are happy with the car."]];
+document.getElementById('qa').innerHTML=qa.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+const cmp=document.getElementById('cmp'),cr=document.getElementById('cmpr');
+cr.addEventListener('input',()=>cmp.style.setProperty('--x',cr.value+'%'));
+const steps=[["Inspect","We check the paint under studio lights and agree the plan and price."],["Wash","Snow foam, hand wash, iron fallout and clay to strip every contaminant."],["Correct","Machine polishing in stages until the swirls are gone."],["Protect","Ceramic or sealant, a final wipe-down and the keys back to you."]];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<div class="st"><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='Thanks. This is a concept site, so nothing was sent.';e.target.reset()});
+
+const chs=[...document.querySelectorAll('.ch')],top=document.getElementById('top'),bar=document.getElementById('bar'),fin=document.getElementById('fin'),hint=document.getElementById('hint');
+window.__prog=0;
+const words=['Dull','Dusty','Clean','Polished','Mirror'];
+function onScroll(){
+  const r=top.getBoundingClientRect(),h=top.offsetHeight-innerHeight;
+  const p=Math.min(1,Math.max(0,-r.top/h));window.__prog=p;
+  chs.forEach(c=>c.classList.toggle('on',p>=+c.dataset.a&&p<+c.dataset.b));
+  const g=Math.min(1,Math.max(0,(p-.15)/.6));
+  bar.style.width=(g*100).toFixed(1)+'%';fin.textContent=words[Math.min(4,Math.floor(g*4.999))];
+  hint.style.opacity=p>.03?0:1;
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+// ---- scroll animations ----
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mark=(sel,cls='',step=0)=>document.querySelectorAll(sel).forEach((el,i)=>{el.classList.add('rv');if(cls)el.classList.add(cls);el.style.setProperty('--d',(i*step).toFixed(2)+'s')});
+mark('.head h2','l');mark('.head p','r');mark('.cmp','z');mark('.svc>div','',.08);mark('.gal figure','z',.1);
+mark('.cer img','l');mark('.cer h2','r');mark('.cer li','r',.08);mark('.st','',.12);mark('details','',.06);mark('.gift','z');
+mark('#book h2','l');mark('.facts div','',.08);mark('form','r');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.rv').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight*.9)el.classList.add('in');else io.observe(el)});
+// parallax on gallery and ceramic images, process line drawing, slider hint
+const pars=[...document.querySelectorAll('.gal img,.cer img')];pars.forEach(p=>p.classList.add('par'));
+const stepsEl=document.getElementById('steps');
+let swept=false;
+function anim(){
+  if(!RM)pars.forEach(img=>{const r=img.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const k=(r.top+r.height/2-innerHeight/2)/innerHeight;img.style.transform=`translateY(${(k*-28).toFixed(1)}px) scale(1.08)`});
+  const s=stepsEl.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight*.85-s.top)/(s.height+innerHeight*.3)));stepsEl.style.setProperty('--p',p.toFixed(3));
+  if(!swept){const c=cmp.getBoundingClientRect();if(c.top<innerHeight*.6&&c.bottom>0){swept=true;if(!RM){let t0=null;const run=ts=>{t0??=ts;const t=(ts-t0)/1800;if(t<1){const v=50+Math.sin(t*Math.PI*2)*28;cr.value=v;cmp.style.setProperty('--x',v+'%');requestAnimationFrame(run)}else{cr.value=50;cmp.style.setProperty('--x','50%')}};requestAnimationFrame(run)}}}
+}
+addEventListener('scroll',anim,{passive:true});anim();
+
+}
+</script>
+<script src="./frames.js"></script>
+
+</body>
+</html>
