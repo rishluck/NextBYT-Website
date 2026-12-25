@@ -1,411 +1,525 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Ella Ridge Tea</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Ella Ridge Tea | Single-estate tea from the Uva highlands</title>
+<meta name="description" content="Ella Ridge Tea: hand-plucked, single-estate Ceylon tea grown at 1,840 m in the Uva highlands of Sri Lanka. A website design concept by NextByt.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: 6-col bento at dusk. One giant kinetic hero, tiles lit like lanterns on a dark tea slope. Single dark look by choice. */
 :root{
-  --night:#08100C;
-  --tile:#0F1A14;
-  --tile-hi:#142219;
-  --line:rgba(214,232,206,.10);
-  --mist:#E3ECDD;
-  --muted:#8C9C90;
-  --leaf:#7DB08B;
-  --amber:#F4A63C;
-  --ember:#B84A1C;
-  --f-display:"Anybody", "Arial Narrow", "Helvetica Neue", sans-serif;
-  --f-body:"Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
-  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
-  --r:26px;
+  --night:#08100C; --tile:#0F1A14; --tile-hi:#142219; --line:rgba(214,232,206,.12);
+  --mist:#E3ECDD; --muted:#93A396; --leaf:#7DB08B; --amber:#F4A63C; --ember:#B84A1C;
+  --f-display:"Anybody","Arial Narrow","Helvetica Neue",sans-serif;
+  --f-body:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --r:26px; --pad:max(20px,env(safe-area-inset-left,0px));
   color-scheme:dark;
 }
-*{box-sizing:border-box}
-html{background:var(--night)}
-body{background:var(--night);color:var(--mist);font:16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:18px 48px;position:relative;overflow-x:hidden}
-/* film grain */
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:overlay;
+*{box-sizing:border-box;min-width:0}
+html{background:var(--night);overflow-x:clip}
+body{margin:0;background:var(--night);color:var(--mist);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-/* ambient glow behind everything */
-body::before{content:"";position:fixed;inset:-20% -10% auto;height:80vh;pointer-events:none;z-index:0;
-  background:radial-gradient(40% 50% at 70% 30%,rgba(244,166,60,.10),transparent 70%),radial-gradient(35% 45% at 15% 10%,rgba(125,176,139,.10),transparent 70%)}
-.wrap{max-width:1240px;margin:0 auto;display:grid;gap:14px;position:relative;z-index:1}
-h1,h2,h3{margin:0;font-family:var(--f-display);text-wrap:balance;line-height:.92}
-p{margin:0}
-.label{font:500 11px/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+img{max-width:100%;display:block}
 a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--f-display);line-height:.95;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.label{font:500 11px/1.3 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
 
-/* nav */
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:4px 6px}
-.brand{display:flex;align-items:center;gap:10px;font:800 18px/1 var(--f-display);font-variation-settings:"wdth" 125;letter-spacing:.02em;text-transform:uppercase}
-.brand svg{width:22px;height:22px}
-nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--muted)}
-nav ul a{text-decoration:none;transition:color .2s}
-nav ul a:hover{color:var(--mist)}
-.pill{font:600 13px/1 var(--f-body);padding:11px 16px;border-radius:999px;background:var(--mist);color:var(--night);text-decoration:none}
-@media (max-width:760px){nav ul{display:none}}
-
-/* ticker */
-.ticker{overflow:hidden;border-block:1px solid var(--line);padding-block:10px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.ticker div{display:flex;gap:40px;width:max-content;font:500 11px/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.ticker span::before{content:"◆";color:var(--amber);margin-right:40px;font-size:8px;vertical-align:2px}
-
-/* bento */
-.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-.t{position:relative;overflow:hidden;min-width:0;border-radius:var(--r);background:linear-gradient(160deg,var(--tile-hi),var(--tile) 60%);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:14px;isolation:isolate}
-.t::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;
-  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(244,166,60,.13),transparent 65%)}
-.t:hover::before{opacity:1}
-
-/* hero */
-.hero{grid-column:1/5;grid-row:1/3;min-height:560px;padding:30px;justify-content:space-between;
-  background:radial-gradient(120% 70% at 75% 110%,rgba(244,166,60,.32),transparent 55%),linear-gradient(180deg,#0C1912 0%,#102419 55%,#1A2A17 100%)}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.hero-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.giant{font-family:var(--f-display);font-weight:900;text-transform:uppercase;line-height:.78;letter-spacing:-.01em;
-  font-size:clamp(64px,13vw,188px);font-variation-settings:"wdth" 150;color:transparent;-webkit-text-stroke:1px rgba(227,236,221,.28);
-  position:absolute;left:22px;right:22px;top:46%;transform:translateY(-50%);z-index:-1;white-space:nowrap;pointer-events:none}
-.hero h1{font-size:clamp(38px,5.4vw,76px);font-weight:800;font-variation-settings:"wdth" 92;letter-spacing:-.02em;max-width:12ch}
-.hero h1 em{font-style:normal;font-weight:300;font-variation-settings:"wdth" 60;color:var(--amber)}
-.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;flex-wrap:wrap}
-.hero-foot p{max-width:36ch;color:rgba(227,236,221,.78);font-size:15px}
-.cta{display:flex;gap:10px;flex-wrap:wrap}
-.btn{font:600 14px/1 var(--f-body);padding:15px 20px;border-radius:999px;border:1px solid transparent;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:10px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn{font:600 15px/1 var(--f-body);padding:16px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:10px;transition:transform .2s,background .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-amber{background:var(--amber);color:#1B1206;box-shadow:0 10px 30px -10px rgba(244,166,60,.7)}
-.btn-ghost{background:rgba(227,236,221,.06);color:var(--mist);border-color:rgba(227,236,221,.22);backdrop-filter:blur(6px)}
+.btn-amber{background:var(--amber);color:#1B1206;box-shadow:0 12px 30px -12px rgba(244,166,60,.8)}
+.btn-ghost{background:rgba(227,236,221,.08);color:var(--mist);border-color:rgba(227,236,221,.28);backdrop-filter:blur(8px)}
 .btn-mist{background:var(--mist);color:var(--night)}
 .btn-line{background:transparent;color:var(--mist);border-color:var(--line)}
-button:focus-visible,.btn:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
 
-/* altitude */
-.alt{grid-column:5/7;grid-row:1}
-.alt-body{display:flex;gap:18px;align-items:stretch;flex:1}
-.scale{position:relative;width:46px;flex:none;border-left:1px solid var(--line);
-  background:repeating-linear-gradient(180deg,var(--line) 0 1px,transparent 1px 10%)}
+/* ---------- header ---------- */
+.ribbon{font:500 12px var(--f-mono);letter-spacing:.04em;text-align:center;padding:8px 16px;color:var(--muted);background:#050a07;border-bottom:1px solid var(--line)}
+.ribbon a{color:var(--amber);text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:rgba(8,16,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;gap:24px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:42px;height:42px}
+.brand b{display:block;white-space:nowrap;font:800 19px/1 var(--f-display);font-variation-settings:"wdth" 125;letter-spacing:.04em;text-transform:uppercase}
+.brand small{display:block;font:500 9.5px/1 var(--f-mono);letter-spacing:.22em;color:var(--leaf);margin-top:5px;text-transform:uppercase}
+nav.main{display:flex;gap:4px;margin:0 auto}
+nav.main a{font-size:15px;color:var(--muted);text-decoration:none;padding:10px 14px;border-radius:999px;transition:color .2s,background .2s}
+nav.main a:hover{color:var(--mist);background:rgba(227,236,221,.06)}
+.basket{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 8px 0 18px;border-radius:999px;border:0;background:var(--mist);color:var(--night);font:600 14px var(--f-body);cursor:pointer}
+.basket svg{width:18px;height:18px}
+.basket b{min-width:28px;height:28px;border-radius:14px;background:var(--night);color:var(--amber);display:grid;place-items:center;font:500 12px var(--f-mono)}
+.menu{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--mist);cursor:pointer;place-items:center}
+.menu svg{width:20px;height:20px}
+.sheet{border-top:1px solid var(--line)}
+.sheet a{display:block;padding:16px 0;font:700 20px var(--f-display);text-decoration:none;border-bottom:1px solid var(--line)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:calc(100svh - 110px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(8,16,12,.55) 0%,rgba(8,16,12,.15) 30%,rgba(8,16,12,.55) 62%,var(--night) 100%),
+  radial-gradient(60% 50% at 80% 90%,rgba(244,166,60,.25),transparent 70%)}
+.hero .wrap{width:100%;padding-top:120px;padding-bottom:56px}
+.hero .top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.hero .top .label{color:rgba(255,255,255,.85);text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.hero h1{font-size:clamp(52px,9vw,140px);font-weight:800;font-variation-settings:"wdth" 92;letter-spacing:-.025em;max-width:11ch;text-shadow:0 10px 50px rgba(0,0,0,.45)}
+.hero h1 em{font-style:normal;font-weight:300;font-variation-settings:"wdth" 58;color:var(--amber)}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-top:32px}
+.hero-foot p{max-width:42ch;color:rgba(227,236,221,.86);font-size:18px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:44px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;max-width:760px}
+.facts div{background:rgba(8,16,12,.7);backdrop-filter:blur(10px);padding:18px 20px}
+.facts b{display:block;font:800 28px/1 var(--f-display);font-variation-settings:"wdth" 80}
+.facts span{font:500 11px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- ticker ---------- */
+.ticker{overflow:hidden;border-block:1px solid var(--line);padding-block:14px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ticker div{display:flex;gap:40px;width:max-content;font:500 12px/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.ticker span::before{content:"◆";color:var(--amber);margin-right:40px;font-size:8px;vertical-align:2px}
+
+/* ---------- sections ---------- */
+section.s{padding-block:clamp(80px,10vw,130px) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head h2{font-size:clamp(40px,6vw,84px);font-weight:900;font-variation-settings:"wdth" 88;letter-spacing:-.02em;margin-top:14px}
+.head h2 em{font-style:normal;font-weight:300;font-variation-settings:"wdth" 58;color:var(--amber)}
+.head p{color:var(--muted);max-width:40ch}
+.t{position:relative;overflow:hidden;border-radius:var(--r);background:linear-gradient(160deg,var(--tile-hi),var(--tile) 60%);border:1px solid var(--line);padding:26px;isolation:isolate}
+.t::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(244,166,60,.13),transparent 65%)}
+.t:hover::before{opacity:1}
+
+/* estate */
+.estate{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px}
+.photo{position:relative;border-radius:var(--r);overflow:hidden;min-height:520px;border:1px solid var(--line)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:18px;bottom:16px;right:18px;font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.8);text-shadow:0 1px 8px #000}
+.estate-r{display:grid;gap:14px}
+.story h3{font-size:clamp(32px,3.4vw,48px);font-weight:800;font-variation-settings:"wdth" 90;margin:14px 0 16px}
+.story p{color:var(--muted);max-width:46ch}
+.story p+p{margin-top:12px}
+.alt{display:flex;gap:20px;align-items:stretch}
+.scale{position:relative;width:46px;flex:none;border-left:1px solid var(--line);background:repeating-linear-gradient(180deg,var(--line) 0 1px,transparent 1px 10%)}
 .scale .mark{position:absolute;left:-1px;top:26.4%;width:60px;height:2px;background:var(--amber);box-shadow:0 0 14px var(--amber)}
 .scale .mark::after{content:"";position:absolute;left:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--amber)}
 .scale small{position:absolute;left:8px;font:400 9px/1 var(--f-mono);color:var(--muted)}
-.big{font:800 clamp(52px,5.6vw,80px)/.85 var(--f-display);font-variation-settings:"wdth" 70;letter-spacing:-.02em}
+.big{font:800 clamp(56px,6vw,88px)/.85 var(--f-display);font-variation-settings:"wdth" 70;letter-spacing:-.02em}
 .big sup{font:500 12px/1 var(--f-mono);letter-spacing:.1em;color:var(--muted);vertical-align:top;margin-left:6px}
-.alt p{font-size:14px;color:var(--muted);max-width:26ch}
 
-/* lot */
-.lot{grid-column:5/7;grid-row:2;background:linear-gradient(150deg,#2A1C0C,#140F09 70%);border-color:rgba(244,166,60,.22)}
-.lot h3{font-size:clamp(30px,3vw,42px);font-weight:800;font-variation-settings:"wdth" 110;text-transform:uppercase}
-.live{display:inline-flex;align-items:center;gap:8px}
-.live i{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 0 rgba(244,166,60,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(244,166,60,0)}100%{box-shadow:0 0 0 0 rgba(244,166,60,0)}}
-.lot dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:auto 0 0;font-size:13px}
-.lot dt{color:var(--muted)}.lot dd{margin:0;font-family:var(--f-mono);text-align:right}
+/* shop */
+.shop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.prod{display:flex;flex-direction:column;gap:14px;padding:14px}
+.tin{border-radius:18px;aspect-ratio:1/1.05;display:grid;place-items:center;overflow:hidden;position:relative}
+.tin svg{width:62%;height:auto;filter:drop-shadow(0 26px 24px rgba(0,0,0,.5));transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.prod:hover .tin svg{transform:translateY(-8px) rotate(-2deg)}
+.prod .meta{padding:0 6px 6px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod .grade{font:500 11px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.prod h3{font-size:24px;font-weight:800;font-variation-settings:"wdth" 92}
+.prod p{color:var(--muted);font-size:14px}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px;border-top:1px dashed var(--line)}
+.buy strong{font:800 24px/1 var(--f-display);font-variation-settings:"wdth" 80}
+.buy small{display:block;font:500 11px var(--f-mono);color:var(--muted);margin-top:4px}
+.add{height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:rgba(227,236,221,.06);color:var(--mist);font:600 14px var(--f-body);cursor:pointer;transition:background .2s,color .2s}
+.add:hover{background:var(--amber);color:#1B1206;border-color:var(--amber)}
+.add.ok{background:var(--leaf);color:#0c1a10;border-color:var(--leaf)}
 
 /* brew */
-.brew{grid-column:1/4;grid-row:3/5}
+.brew-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
 .brew-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px}
-.brew h2{font-size:clamp(30px,3.2vw,44px);font-weight:800;font-variation-settings:"wdth" 88}
-.grades{display:flex;flex-wrap:wrap;gap:6px}
-.grades button{font:500 12px/1 var(--f-mono);letter-spacing:.08em;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(227,236,221,.03);color:var(--mist);cursor:pointer;transition:all .2s}
-.grades button:hover{border-color:rgba(244,166,60,.5)}
+.brew-head h3{font-size:clamp(30px,3.2vw,44px);font-weight:800;font-variation-settings:"wdth" 88}
+.grades{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.grades button{font:500 12px/1 var(--f-mono);letter-spacing:.08em;padding:11px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(227,236,221,.03);color:var(--mist);cursor:pointer}
 .grades button[aria-pressed="true"]{background:var(--amber);color:#1B1206;border-color:var(--amber)}
-.brew-body{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:26px;align-items:center;flex:1}
-.cup{position:relative;aspect-ratio:1;max-width:100%}
+.brew-body{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:26px;align-items:center}
+.cup{position:relative;aspect-ratio:1}
 .cup svg{width:100%;height:100%;display:block}
-.cup .time{position:absolute;inset:0;display:grid;place-items:center;font:500 30px/1 var(--f-mono);font-variant-numeric:tabular-nums;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.cup .time{position:absolute;inset:0;display:grid;place-items:center;font:500 30px/1 var(--f-mono);color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
 .steam{position:absolute;left:50%;top:-6px;transform:translateX(-50%);display:flex;gap:14px;opacity:0;transition:opacity .6s}
 .steam span{width:2px;height:34px;border-radius:2px;background:linear-gradient(transparent,rgba(227,236,221,.5),transparent);animation:rise 2.4s ease-in-out infinite}
 .steam span:nth-child(2){animation-delay:.6s;height:44px}.steam span:nth-child(3){animation-delay:1.2s}
 @keyframes rise{0%{transform:translateY(10px) scaleY(.6);opacity:0}50%{opacity:1}100%{transform:translateY(-22px) scaleY(1.1);opacity:0}}
 .steeping .steam{opacity:1}
-.specs{display:grid;gap:12px;min-width:0}
+.specs{display:grid;gap:12px}
 .spec{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:10px;font-size:14px}
 .spec span:first-child{color:var(--muted)}
-.spec span:last-child{text-align:right}
 .brew-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
 .note{font-size:13px;color:var(--amber);min-height:1.4em}
-.liq{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted)}
-.liq b{flex:1;height:6px;border-radius:9px;background:linear-gradient(90deg,#EBCB7A,#D9922F,#A9481A)}
+.brew-photo{min-height:100%}
 
-/* standard */
-.std{grid-column:4/7;grid-row:3;flex-direction:row;align-items:center;gap:20px}
-.std svg{width:120px;flex:none}
-.std h3{font-size:clamp(30px,3.4vw,48px);font-weight:900;font-variation-settings:"wdth" 62;text-transform:uppercase;line-height:.88}
-.std h3 span{color:var(--leaf)}
-.std p{font-size:14px;color:var(--muted);margin-top:10px;max-width:34ch}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.step{padding:0;display:flex;flex-direction:column}
+.step .im{aspect-ratio:4/3.2;overflow:hidden}
+.step .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.step:hover .im img{transform:scale(1.06)}
+.step .tx{padding:20px 22px 24px;display:grid;gap:8px}
+.step .n{font:500 12px var(--f-mono);color:var(--amber);letter-spacing:.12em}
+.step h3{font-size:26px;font-weight:800;font-variation-settings:"wdth" 90}
+.step p{color:var(--muted);font-size:14.5px}
 
-/* calendar */
-.cal{grid-column:4/7;grid-row:4}
-.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:110px}
-.months i{display:block;border-radius:99px;background:rgba(227,236,221,.10);transform-origin:bottom}
+/* seasons bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.cal{grid-column:1/4}.fresh{grid-column:4/7}.std{grid-column:1/4;display:flex;gap:20px;align-items:center}.price{grid-column:4/7;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:120px;margin-top:18px}
+.months i{display:block;border-radius:99px;background:rgba(227,236,221,.10)}
 .months i.good{background:linear-gradient(180deg,var(--leaf),rgba(125,176,139,.25))}
 .months i.peak{background:linear-gradient(180deg,var(--amber),rgba(244,166,60,.25));box-shadow:0 0 22px -4px rgba(244,166,60,.55)}
-.mlab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;text-align:center;font:500 10px/1 var(--f-mono);color:var(--muted)}
-.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.mlab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;text-align:center;font:500 10px/1 var(--f-mono);color:var(--muted);margin-top:8px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:14px}
 .legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
-
-/* fresh */
-.fresh{grid-column:1/4}
+.fresh h3{font-size:clamp(26px,2.6vw,36px);font-weight:800;font-variation-settings:"wdth" 95;margin:12px 0 18px}
 .fresh .row{display:grid;grid-template-columns:110px minmax(0,1fr) auto;align-items:center;gap:12px;font-size:13px}
-.fresh .bar{height:10px;border-radius:9px;background:rgba(227,236,221,.06);overflow:hidden}
-.fresh .bar b{display:block;height:100%;border-radius:9px}
-.fresh h3{font-size:clamp(26px,2.6vw,34px);font-weight:800;font-variation-settings:"wdth" 95}
-
-/* price */
-.price{grid-column:4/7;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.fresh .row+.row{margin-top:10px}
+.bar{height:10px;border-radius:9px;background:rgba(227,236,221,.06);overflow:hidden}
+.bar b{display:block;height:100%;border-radius:9px}
+.std svg{width:110px;flex:none}
+.std h3{font-size:clamp(30px,3.4vw,46px);font-weight:900;font-variation-settings:"wdth" 62;text-transform:uppercase;line-height:.88;margin-top:10px}
+.std h3 span{color:var(--leaf)}
+.std p{font-size:14px;color:var(--muted);margin-top:10px;max-width:34ch}
 .price .big{color:var(--amber)}
-.price p{font-size:14px;color:var(--muted);max-width:26ch}
+.price p{font-size:14px;color:var(--muted);max-width:28ch}
 
-/* subscribe */
-.sub{grid-column:1/-1;padding:36px;background:radial-gradient(80% 140% at 100% 0%,rgba(125,176,139,.18),transparent 60%),linear-gradient(160deg,var(--tile-hi),var(--tile))}
-.sub-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
-.sub h2{font-size:clamp(40px,6vw,88px);font-weight:900;font-variation-settings:"wdth" 120;text-transform:uppercase;letter-spacing:-.02em}
-.sub h2 span{font-weight:300;font-variation-settings:"wdth" 55;color:var(--leaf)}
-.sub form{display:flex;flex-wrap:wrap;gap:8px}
-.sub input{flex:1 1 200px;min-width:0;font:15px var(--f-body);padding:15px 18px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--mist)}
-.sub input::placeholder{color:var(--muted)}
-.msg{flex-basis:100%;font-size:13px;color:var(--amber);min-height:1.4em}
-.sr{position:absolute;left:-9999px}
+/* club */
+.club{position:relative;border-radius:34px;overflow:hidden;isolation:isolate;padding:clamp(32px,6vw,84px);border:1px solid var(--line)}
+.club>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.club::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,16,12,.94) 0%,rgba(8,16,12,.75) 45%,rgba(8,16,12,.35) 100%)}
+.club h2{font-size:clamp(44px,7vw,104px);font-weight:900;font-variation-settings:"wdth" 120;text-transform:uppercase;letter-spacing:-.02em;max-width:9ch}
+.club h2 span{font-weight:300;font-variation-settings:"wdth" 55;color:var(--leaf)}
+.club ul{list-style:none;padding:0;margin:24px 0 28px;display:grid;gap:10px;max-width:440px}
+.club li{display:flex;gap:12px;align-items:center;color:rgba(227,236,221,.88)}
+.club li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber);flex:none}
+.club form{display:flex;flex-wrap:wrap;gap:8px;max-width:520px}
+.club input{flex:1 1 220px;font:15px var(--f-body);padding:16px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--mist)}
+.club input::placeholder{color:var(--muted)}
+.msg{flex-basis:100%;font-size:14px;color:var(--amber);min-height:1.4em}
 
-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:6px;font-size:12px;color:var(--muted)}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 26px var(--f-mono);color:var(--amber);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin:0 0 20px;max-width:60ch}
 
-/* responsive */
-@media (max-width:1000px){
-  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero,.brew,.std,.cal,.fresh,.price,.sub{grid-column:1/-1;grid-row:auto}
-  .alt,.lot{grid-column:auto;grid-row:auto}
-  .hero{min-height:500px}
+/* footer */
+footer{margin-top:clamp(80px,10vw,130px);border-top:1px solid var(--line);padding-block:56px 28px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.fgrid p{color:var(--muted);margin-top:16px;max-width:32ch;font-size:14px}
+.fgrid h4{margin:0 0 14px;font:500 11px var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14.5px}
+.fgrid a{text-decoration:none}
+.fgrid a:hover{color:var(--amber)}
+.credits{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.7}
+.credits a{color:var(--mist)}
+.legal{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;font:500 12px var(--f-mono);color:var(--muted)}
+.legal a{color:var(--amber);text-decoration:none}
+
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;background:var(--mist);color:var(--night);padding:14px 22px;border-radius:999px;font-weight:600;font-size:14px;transition:opacity .3s,transform .3s;pointer-events:none;z-index:80;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+  nav.main{display:none}
+  .menu{display:grid}
+  .hdr .basket{margin-left:auto}
+  .estate,.brew-grid,.faq{grid-template-columns:minmax(0,1fr)}
+  .photo{min-height:380px}
+  .shop,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bento>*{grid-column:1/-1!important}
+  .fgrid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:620px){
-  .bento{grid-template-columns:minmax(0,1fr)}
-  .alt,.lot{grid-column:1/-1}
-  .hero{min-height:520px;padding:22px}
+  .shop,.steps{grid-template-columns:minmax(0,1fr)}
+  .facts{grid-template-columns:minmax(0,1fr)}
   .brew-body{grid-template-columns:minmax(0,1fr)}
   .cup{width:200px;margin:0 auto}
   .std{flex-direction:column;align-items:flex-start}
-  .sub{padding:24px}.sub-grid{grid-template-columns:minmax(0,1fr)}
   .fresh .row{grid-template-columns:84px minmax(0,1fr) auto}
+  .basket .bt{display:none}
+  .brand small{display:none}
+  .brand b{font-size:17px}
+  .fgrid{grid-template-columns:1fr}
+  .hero .wrap{padding-top:80px}
 }
-
-/* motion */
 @media (prefers-reduced-motion:no-preference){
   .ticker div{animation:tick 38s linear infinite}
   @keyframes tick{to{transform:translateX(-50%)}}
-  .giant{animation:stretch 1.6s cubic-bezier(.2,.8,.2,1) both}
-  @keyframes stretch{from{font-variation-settings:"wdth" 50;letter-spacing:.2em}to{font-variation-settings:"wdth" 150;letter-spacing:-.01em}}
-  .t{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
-  .bento>.t:nth-child(2){animation-delay:.08s}.bento>.t:nth-child(3){animation-delay:.16s}.bento>.t:nth-child(4){animation-delay:.24s}
-  .bento>.t:nth-child(5){animation-delay:.32s}.bento>.t:nth-child(6){animation-delay:.4s}.bento>.t:nth-child(7){animation-delay:.48s}
-  .bento>.t:nth-child(8){animation-delay:.56s}.bento>.t:nth-child(9){animation-delay:.64s}
-  @keyframes in{from{transform:translateY(14px) scale(.985)}to{transform:none}}
-  .months i{animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
-  @keyframes grow{from{transform:scaleY(.15)}to{transform:none}}
-  .t{transition:border-color .3s}
-  .t:hover{border-color:rgba(244,166,60,.28)}
+  .hero>img{animation:drift 18s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:scale(1.1) translate(-1.5%,-1%)}}
 }
-@media (prefers-reduced-motion:reduce){.live i,.steam span{animation:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
+</head>
+<body>
 
-<div class="wrap">
-  <nav>
-    <div class="brand">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22C12 14 6 12 4 6c5 0 8 3 8 8 0-6 3-10 8-12-1 7-4 10-8 12" stroke="#F4A63C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Ella Ridge
+<div class="ribbon">Website design concept by <a href="https://nextbyt.uk" target="_blank" rel="noopener">NextByt</a> · Ella Ridge is a fictional brand, not a live store</div>
+
+<header>
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="Ella Ridge Tea, home">
+      <img src="logo.svg" alt="" width="42" height="42">
+      <span><b>Ella Ridge</b><small>Tea · Uva Highlands</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#shop">Shop</a><a href="#estate">Estate</a><a href="#brew">Brew</a><a href="#process">Leaf to cup</a><a href="#seasons">Seasons</a><a href="#club">Club</a>
+    </nav>
+    <button class="basket" id="basket" type="button" aria-label="Basket, 0 items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bt">Basket</span><b id="count">0</b></button>
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+  <nav class="sheet wrap" id="sheet" aria-label="Mobile" hidden><a href="#shop">Shop</a><a href="#estate">Estate</a><a href="#brew">Brew</a><a href="#process">Leaf to cup</a><a href="#seasons">Seasons</a><a href="#club">Club</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <img src="img/hero.webp" alt="Clouds drifting through the Ella Gap valley in Sri Lanka's hill country" width="1920" height="1280" fetchpriority="high">
+    <div class="wrap">
+      <div class="top"><span class="label">Single estate · Sri Lanka</span><span class="label mono">06°52′N 81°03′E</span></div>
+      <h1 id="h1">Tea grown <em>above</em> the clouds.</h1>
+      <div class="hero-foot">
+        <p>One ridge in the Uva highlands, picked by hand and rolled the old way. It leaves the hills and reaches your kettle in three weeks.</p>
+        <div class="cta">
+          <a class="btn btn-amber" href="#shop">Shop the teas <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#estate">Visit the estate</a>
+        </div>
+      </div>
+      <div class="facts">
+        <div><b class="mono">1,840 m</b><span>Above sea level</span></div>
+        <div><b>By hand</b><span>Two leaves &amp; a bud</span></div>
+        <div><b class="mono">21 days</b><span>Leaf to kettle</span></div>
+      </div>
     </div>
-    <ul><li><a href="#brew">Brew</a></li><li><a href="#season">Seasons</a></li><li><a href="#estate">Estate</a></li><li><a href="#join">Club</a></li></ul>
-    <a class="pill" href="#join">Get the tin</a>
-  </nav>
+  </section>
 
   <div class="ticker" aria-hidden="true"><div>
     <span>Lot ER-26-114</span><span>Plucked 28.10.26</span><span>1,840 m a.s.l.</span><span>Uva Province</span><span>Second flush</span><span>Hand-rolled orthodox</span>
     <span>Lot ER-26-114</span><span>Plucked 28.10.26</span><span>1,840 m a.s.l.</span><span>Uva Province</span><span>Second flush</span><span>Hand-rolled orthodox</span>
   </div></div>
 
-  <main class="bento">
-    <section class="t hero" id="estate">
-      <canvas id="slope" aria-hidden="true"></canvas>
-      <div class="giant" aria-hidden="true">Ella·Uva</div>
-      <div class="hero-top">
-        <span class="label">Single estate · Sri Lanka</span>
-        <span class="label mono">06°52′N 81°03′E</span>
-      </div>
-      <div style="display:grid;gap:26px">
-        <h1>Tea grown <em>above</em> the clouds.</h1>
-        <div class="hero-foot">
-          <p>One ridge in the Uva highlands, picked by hand and rolled the old way. It leaves the hills and reaches your kettle in three weeks.</p>
-          <div class="cta">
-            <a class="btn btn-amber" href="#brew">Shop second flush <span aria-hidden="true">→</span></a>
-            <a class="btn btn-ghost" href="#season">When it's best</a>
+  <section class="s wrap" id="estate" aria-labelledby="estT">
+    <div class="estate">
+      <figure class="photo rv" style="margin:0"><img src="img/estate.webp" alt="Rows of tea bushes on a misty slope outside Ella" width="1400" height="1050" loading="lazy"><figcaption>The estate · outside Ella, Uva Province</figcaption></figure>
+      <div class="estate-r">
+        <div class="t story rv">
+          <span class="label">The estate</span>
+          <h3 id="estT">One ridge. One estate. No blending.</h3>
+          <p>Every tin of Ella Ridge comes from the same slope above the Ella Gap. Morning mist rolls up the valley, the sun burns it off by ten, and the leaf grows slowly in the cool air.</p>
+          <p>We pick, wither, roll and dry it within a day, a few hundred metres from where it grew.</p>
+        </div>
+        <div class="t rv" style="--d:.1s">
+          <span class="label">Altitude</span>
+          <div class="alt" style="margin-top:16px">
+            <div class="scale" aria-hidden="true"><small style="top:2%">2500</small><small style="top:48%">1250</small><small style="bottom:2%">0</small><div class="mark"></div></div>
+            <div style="display:grid;gap:10px;align-content:center">
+              <div class="big mono">1,840<sup>m</sup></div>
+              <p style="color:var(--muted);font-size:14px;max-width:28ch">Cold nights slow the leaf down. That's where the brisk, bright cup comes from.</p>
+            </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="t alt">
-      <span class="label">Altitude</span>
-      <div class="alt-body">
-        <div class="scale" aria-hidden="true">
-          <small style="top:2%">2500</small><small style="top:48%">1250</small><small style="bottom:2%">0</small>
-          <div class="mark"></div>
-        </div>
-        <div style="display:grid;gap:10px;align-content:center">
-          <div class="big mono">1,840<sup>m</sup></div>
-          <p>Cold nights slow the leaf down. That's where the brisk, bright cup comes from.</p>
-        </div>
-      </div>
-    </section>
+  <section class="s wrap" id="shop" aria-labelledby="shopT">
+    <div class="head rv"><div><span class="label">Shop the teas</span><h2 id="shopT">Four grades, <em>one ridge.</em></h2></div><p>Loose leaf in 100 g tins. Free UK delivery over £30, and every tin is dated with its plucking day.</p></div>
+    <div class="shop" id="shopGrid"></div>
+  </section>
 
-    <section class="t lot">
-      <span class="label live"><i></i>Now shipping</span>
-      <h3>Second<br>flush</h3>
-      <dl>
-        <dt>Lot</dt><dd>ER-26-114</dd>
-        <dt>Plucked</dt><dd>28 Oct 2026</dd>
-        <dt>Pluckers</dt><dd>14</dd>
-      </dl>
-    </section>
-
-    <section class="t brew" id="brew">
-      <div class="brew-head">
-        <h2>Steep it right</h2>
-        <span class="label" id="gname">Broken Orange Pekoe</span>
-      </div>
-      <div class="grades" role="group" aria-label="Choose a leaf grade">
-        <button type="button" data-g="0" aria-pressed="true">BOP</button>
-        <button type="button" data-g="1" aria-pressed="false">FBOP</button>
-        <button type="button" data-g="2" aria-pressed="false">OP1</button>
-        <button type="button" data-g="3" aria-pressed="false">Silver Tips</button>
-      </div>
-      <div class="brew-body">
-        <div class="cup" id="cup">
-          <div class="steam" aria-hidden="true"><span></span><span></span><span></span></div>
-          <svg viewBox="0 0 200 200" aria-hidden="true">
-            <defs>
-              <radialGradient id="liqG" cx="42%" cy="38%" r="70%">
-                <stop offset="0" id="s0" stop-color="#F3DCA0"/>
-                <stop offset="1" id="s1" stop-color="#D8B25E"/>
-              </radialGradient>
-              <radialGradient id="rimG" cx="50%" cy="40%" r="60%">
-                <stop offset="0" stop-color="#EDF1E9"/><stop offset="1" stop-color="#B9C2B5"/>
-              </radialGradient>
-            </defs>
-            <circle cx="100" cy="100" r="94" fill="none" stroke="rgba(227,236,221,.08)" stroke-width="5"/>
-            <circle id="prog" cx="100" cy="100" r="94" fill="none" stroke="#F4A63C" stroke-width="5" stroke-linecap="round" stroke-dasharray="590.6" stroke-dashoffset="590.6" transform="rotate(-90 100 100)" style="transition:stroke-dashoffset 1s linear"/>
-            <circle cx="100" cy="100" r="74" fill="url(#rimG)"/>
-            <circle cx="100" cy="100" r="64" fill="url(#liqG)"/>
-            <ellipse cx="80" cy="76" rx="20" ry="8" fill="rgba(255,255,255,.28)" transform="rotate(-30 80 76)"/>
-          </svg>
-          <div class="time" id="time" aria-live="polite">3:00</div>
+  <section class="s wrap" id="brew" aria-labelledby="brewT">
+    <div class="head rv"><div><span class="label">Brew guide</span><h2 id="brewT">Steep it <em>right.</em></h2></div><p>Pick a grade, start the timer and watch the cup darken. Lift the leaves out when it rings.</p></div>
+    <div class="brew-grid">
+      <div class="t rv">
+        <div class="brew-head"><h3>Your timer</h3><span class="label" id="gname">Broken Orange Pekoe</span></div>
+        <div class="grades" role="group" aria-label="Choose a leaf grade">
+          <button type="button" data-g="0" aria-pressed="true">BOP</button>
+          <button type="button" data-g="1" aria-pressed="false">FBOP</button>
+          <button type="button" data-g="2" aria-pressed="false">OP1</button>
+          <button type="button" data-g="3" aria-pressed="false">Silver Tips</button>
         </div>
-        <div class="specs">
-          <div class="spec"><span>Water</span><span class="mono" id="temp">95 °C</span></div>
-          <div class="spec"><span>Leaf</span><span class="mono" id="dose">2.5 g per 250 ml</span></div>
-          <div class="spec"><span>In the cup</span><span id="cupd">Brisk, malty, good with milk</span></div>
-          <div class="liq"><span>Pale</span><b></b><span>Strong</span></div>
-          <div class="brew-actions">
-            <button class="btn btn-mist" type="button" id="start">Start steeping</button>
-            <button class="btn btn-line" type="button" id="reset">Reset</button>
+        <div class="brew-body">
+          <div class="cup" id="cup">
+            <div class="steam" aria-hidden="true"><span></span><span></span><span></span></div>
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <defs>
+                <radialGradient id="liqG" cx="42%" cy="38%" r="70%"><stop offset="0" id="s0" stop-color="#F3E6B8"/><stop offset="1" id="s1" stop-color="#E2C886"/></radialGradient>
+                <radialGradient id="rimG" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#EDF1E9"/><stop offset="1" stop-color="#B9C2B5"/></radialGradient>
+              </defs>
+              <circle cx="100" cy="100" r="94" fill="none" stroke="rgba(227,236,221,.08)" stroke-width="5"/>
+              <circle id="prog" cx="100" cy="100" r="94" fill="none" stroke="#F4A63C" stroke-width="5" stroke-linecap="round" stroke-dasharray="590.6" stroke-dashoffset="590.6" transform="rotate(-90 100 100)" style="transition:stroke-dashoffset 1s linear"/>
+              <circle cx="100" cy="100" r="74" fill="url(#rimG)"/>
+              <circle cx="100" cy="100" r="64" fill="url(#liqG)"/>
+              <ellipse cx="80" cy="76" rx="20" ry="8" fill="rgba(255,255,255,.28)" transform="rotate(-30 80 76)"/>
+            </svg>
+            <div class="time" id="time" aria-live="polite">3:00</div>
           </div>
-          <p class="note" id="note"></p>
+          <div class="specs">
+            <div class="spec"><span>Water</span><span class="mono" id="temp">95 °C</span></div>
+            <div class="spec"><span>Leaf</span><span class="mono" id="dose">2.5 g per 250 ml</span></div>
+            <div class="spec"><span>In the cup</span><span id="cupd">Brisk, malty, good with milk</span></div>
+            <div class="brew-actions"><button class="btn btn-mist" type="button" id="start">Start steeping</button><button class="btn btn-line" type="button" id="reset">Reset</button></div>
+            <p class="note" id="note"></p>
+          </div>
         </div>
       </div>
-    </section>
+      <figure class="photo brew-photo rv" style="margin:0;--d:.1s"><img src="img/cup.webp" alt="A cup of dark black tea on a wooden table, seen from above" width="1200" height="800" loading="lazy"><figcaption>BOP · three minutes · a splash of milk</figcaption></figure>
+    </div>
+  </section>
 
-    <section class="t std">
-      <svg viewBox="0 0 120 140" fill="none" aria-hidden="true">
-        <path d="M60 136V58" stroke="#7DB08B" stroke-width="2" stroke-linecap="round"/>
-        <path d="M60 58c-3-18 2-34 8-46 6 13 7 30-8 46z" fill="rgba(244,166,60,.18)" stroke="#F4A63C" stroke-width="1.6"/>
-        <path d="M60 90C40 92 18 80 10 60c22-4 42 6 50 30z" fill="rgba(125,176,139,.16)" stroke="#7DB08B" stroke-width="1.6"/>
-        <path d="M60 110c18 0 40-12 50-32-22-4-44 8-50 32z" fill="rgba(125,176,139,.16)" stroke="#7DB08B" stroke-width="1.6"/>
-        <path d="M14 61c16 6 30 16 44 28M106 79c-14 6-28 16-44 30" stroke="#7DB08B" stroke-width=".8" opacity=".6"/>
-      </svg>
-      <div>
-        <span class="label">The plucking standard</span>
-        <h3 style="margin-top:10px">Two leaves <span>&amp;</span> a&nbsp;bud.</h3>
-        <p>Nothing older goes in the basket. Each picker covers about one row an hour.</p>
+  <section class="s wrap" id="process" aria-labelledby="procT">
+    <div class="head rv"><div><span class="label">Leaf to cup</span><h2 id="procT">Made in <em>a single day.</em></h2></div><p>The old orthodox method, done on the estate. No machines cutting the leaf to dust.</p></div>
+    <div class="steps">
+      <article class="t step rv"><div class="im"><img src="img/pluck.webp" alt="A tea picker with a basket plucking leaves on a hillside" width="1200" height="800" loading="lazy"></div><div class="tx"><span class="n">01 · 6 AM</span><h3>Pluck</h3><p>Only two leaves and a bud, picked by hand before the sun gets high.</p></div></article>
+      <article class="t step rv" style="--d:.08s"><div class="im"><img src="img/leaf.webp" alt="Close-up of fresh green tea leaves on the bush" width="1200" height="800" loading="lazy"></div><div class="tx"><span class="n">02 · Noon</span><h3>Wither</h3><p>The leaf rests on cool air for twelve hours until it goes soft and supple.</p></div></article>
+      <article class="t step rv" style="--d:.16s"><div class="im"><img src="img/dry.webp" alt="Dark twisted leaves of dry black tea" width="1000" height="750" loading="lazy"></div><div class="tx"><span class="n">03 · Evening</span><h3>Roll &amp; oxidise</h3><p>Rolled to release its juices, then left to turn coppery and fragrant.</p></div></article>
+      <article class="t step rv" style="--d:.24s"><div class="im"><img src="img/picker.webp" alt="A tea picker smiling between tall tea bushes" width="1200" height="800" loading="lazy"></div><div class="tx"><span class="n">04 · Night</span><h3>Dry &amp; sort</h3><p>Fired dry, sorted by grade, tasted, dated and sealed in the tin.</p></div></article>
+    </div>
+  </section>
+
+  <section class="s wrap" id="seasons" aria-labelledby="seaT">
+    <div class="head rv"><div><span class="label">Seasons</span><h2 id="seaT">When it's <em>best.</em></h2></div><p>Uva tea peaks when the dry winds blow over the hills in late summer.</p></div>
+    <div class="bento">
+      <div class="t cal rv">
+        <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="label">Uva quality calendar</span><span class="label">Peak Jul to Sep</span></div>
+        <div class="months" aria-label="Quality is highest July to September">
+          <i style="height:28%"></i><i style="height:32%"></i><i style="height:38%"></i><i class="good" style="height:46%"></i><i class="good" style="height:54%"></i><i class="good" style="height:70%"></i><i class="peak" style="height:94%"></i><i class="peak" style="height:100%"></i><i class="peak" style="height:86%"></i><i class="good" style="height:60%"></i><i class="good" style="height:44%"></i><i style="height:32%"></i>
+        </div>
+        <div class="mlab"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
+        <div class="legend"><span><i style="background:var(--amber)"></i>Peak</span><span><i style="background:var(--leaf)"></i>Good</span><span><i style="background:rgba(227,236,221,.25)"></i>Monsoon</span></div>
       </div>
-    </section>
-
-    <section class="t cal" id="season">
-      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="label">Uva quality calendar</span><span class="label">Peak Jul to Sep</span></div>
-      <div class="months" aria-label="Quality is highest July to September">
-        <i style="height:28%"></i><i style="height:32%"></i><i style="height:38%"></i><i class="good" style="height:46%"></i>
-        <i class="good" style="height:54%"></i><i class="good" style="height:70%"></i><i class="peak" style="height:94%"></i><i class="peak" style="height:100%"></i>
-        <i class="peak" style="height:86%"></i><i class="good" style="height:60%"></i><i class="good" style="height:44%"></i><i style="height:32%"></i>
-      </div>
-      <div class="mlab"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
-      <div class="legend"><span><i style="background:var(--amber)"></i>Peak</span><span><i style="background:var(--leaf)"></i>Good</span><span><i style="background:rgba(227,236,221,.25)"></i>Monsoon</span></div>
-    </section>
-
-    <section class="t fresh">
-      <span class="label">Leaf to kettle</span>
-      <h3>Months fresher than the shop shelf.</h3>
-      <div style="display:grid;gap:10px">
+      <div class="t fresh rv" style="--d:.08s">
+        <span class="label">Leaf to kettle</span>
+        <h3>Months fresher than the shop shelf.</h3>
         <div class="row"><span>Ella Ridge</span><div class="bar"><b style="width:4%;background:var(--amber);box-shadow:0 0 12px var(--amber)"></b></div><span class="mono">21 days</span></div>
         <div class="row"><span style="color:var(--muted)">Typical bag</span><div class="bar"><b style="width:100%;background:rgba(227,236,221,.22)"></b></div><span class="mono" style="color:var(--muted)">~540 days</span></div>
       </div>
-    </section>
-
-    <section class="t price">
-      <div style="display:grid;gap:8px">
-        <span class="label">Monthly tin</span>
-        <div class="big mono">£14<sup>/mo</sup></div>
+      <div class="t std rv">
+        <svg viewBox="0 0 120 140" fill="none" aria-hidden="true">
+          <path d="M60 136V58" stroke="#7DB08B" stroke-width="2" stroke-linecap="round"/>
+          <path d="M60 58c-3-18 2-34 8-46 6 13 7 30-8 46z" fill="rgba(244,166,60,.18)" stroke="#F4A63C" stroke-width="1.6"/>
+          <path d="M60 90C40 92 18 80 10 60c22-4 42 6 50 30z" fill="rgba(125,176,139,.16)" stroke="#7DB08B" stroke-width="1.6"/>
+          <path d="M60 110c18 0 40-12 50-32-22-4-44 8-50 32z" fill="rgba(125,176,139,.16)" stroke="#7DB08B" stroke-width="1.6"/>
+        </svg>
+        <div><span class="label">The plucking standard</span><h3>Two leaves <span>&amp;</span> a&nbsp;bud.</h3><p>Nothing older goes in the basket. Each picker covers about one row an hour.</p></div>
       </div>
-      <p>100 g of whatever was best that month. About 40 cups. Free UK delivery, skip any time.</p>
-    </section>
-
-    <section class="t sub" id="join">
-      <div class="sub-grid">
-        <h2>The Ridge <span>Club</span></h2>
-        <div style="display:grid;gap:14px">
-          <p style="color:var(--muted);max-width:38ch">Get the newest lot before it's listed, with tasting notes from the factory floor.</p>
-          <form id="f" novalidate>
-            <label for="email" class="sr">Email address</label>
-            <input id="email" type="email" placeholder="you@example.com" autocomplete="email">
-            <button class="btn btn-amber" type="submit">Join the club</button>
-            <p class="msg" id="msg" aria-live="polite"></p>
-          </form>
-        </div>
+      <div class="t price rv" style="--d:.08s">
+        <div style="display:grid;gap:8px"><span class="label">Monthly tin</span><div class="big mono">£14<sup>/mo</sup></div></div>
+        <p>100 g of whatever was best that month. About 40 cups. Free UK delivery, skip any time.</p>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer><span>Ella Ridge Tea Co. · A design concept by NextByt</span><span class="mono">Bento grid study · 2026</span></footer>
-</div>
+  <section class="s wrap" id="club" aria-labelledby="clubT">
+    <div class="club rv">
+      <img src="img/club.webp" alt="" width="1800" height="1200" loading="lazy">
+      <span class="label">The Ridge Club · £14 a month</span>
+      <h2 id="clubT" style="margin-top:14px">The Ridge <span>Club</span></h2>
+      <ul>
+        <li>The newest lot, before it's listed in the shop</li>
+        <li>Tasting notes from the factory floor</li>
+        <li>Free UK delivery, pause or skip any month</li>
+      </ul>
+      <form id="f" novalidate>
+        <label for="email" class="sr">Email address</label>
+        <input id="email" type="email" placeholder="you@example.com" autocomplete="email">
+        <button class="btn btn-amber" type="submit">Join the club</button>
+        <p class="msg" id="msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="s wrap" aria-labelledby="faqT">
+    <div class="faq">
+      <div class="rv"><span class="label">Questions</span><h2 id="faqT" style="font-size:clamp(40px,5vw,72px);font-weight:900;font-variation-settings:'wdth' 88;margin-top:14px">Good to know</h2></div>
+      <div class="rv" style="--d:.08s">
+        <details><summary>How fresh is the tea when it arrives?</summary><p>Most tins reach you about three weeks after plucking. The plucking date is printed on every tin.</p></details>
+        <details><summary>Which grade should I start with?</summary><p>BOP if you drink tea with milk, OP1 if you like it light and plain. Silver Tips is the rare one, best without milk.</p></details>
+        <details><summary>Do you deliver outside the UK?</summary><p>Yes, to most of Europe. Delivery is free in the UK on orders over £30.</p></details>
+        <details><summary>Can I pause the Ridge Club?</summary><p>Any time, from your account. Skip a month or cancel with one click.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="#top"><img src="logo.svg" alt="" width="42" height="42"><span><b>Ella Ridge</b><small>Tea · Uva Highlands</small></span></a>
+        <p>Single-estate Ceylon tea, plucked by hand at 1,840 m and sent straight from the ridge.</p>
+      </div>
+      <div><h4>Shop</h4><ul><li><a href="#shop">All teas</a></li><li><a href="#club">Ridge Club</a></li><li><a href="#shop">Gift tins</a></li></ul></div>
+      <div><h4>Learn</h4><ul><li><a href="#estate">The estate</a></li><li><a href="#process">Leaf to cup</a></li><li><a href="#brew">Brew guide</a></li><li><a href="#seasons">Seasons</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#top">Delivery</a></li><li><a href="#top">Returns</a></li><li><a href="#top">Contact</a></li></ul></div>
+    </div>
+    <p class="credits">Photos: Ella Gap, valley clouds, tea plucking and fresh leaves by Vyacheslav Argenberg (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>); misty plantation by Adam Jones (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>); cup of tea by Kritzolina (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>); dry tea leaves by HeroidShehu (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>), all via Wikimedia Commons; tea picker from Pexels. Images resized.</p>
+    <div class="legal"><span>© 2026 Ella Ridge Tea Co. · A fictional brand</span><span>Design concept by <a href="https://nextbyt.uk" target="_blank" rel="noopener">NextByt</a></span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
   var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* spotlight on tiles */
-  document.querySelectorAll(".t").forEach(function(t){
-    t.addEventListener("pointermove",function(e){var r=t.getBoundingClientRect();t.style.setProperty("--mx",(e.clientX-r.left)+"px");t.style.setProperty("--my",(e.clientY-r.top)+"px")});
-  });
-
-  /* tea terraces */
-  var cv=$("slope"),ctx=cv.getContext("2d"),W,H,dpr;
-  function size(){var r=cv.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
-  function draw(t){
-    ctx.clearRect(0,0,W,H);
-    var rows=26;
-    for(var i=0;i<rows;i++){
-      var p=i/rows, y0=H*.45+Math.pow(p,1.6)*H*.62;
-      var amp=6+p*22, gap=4+p*10, rad=.7+p*2.6;
-      ctx.fillStyle="rgba("+Math.round(110+p*40)+","+Math.round(170-p*20)+","+Math.round(125-p*30)+","+(0.12+p*0.5)+")";
-      for(var x=-20;x<W+20;x+=gap){
-        var y=y0+Math.sin(x*.006+i*.55+t*.00012)*amp+Math.sin(x*.017-i*.3)*amp*.25;
-        ctx.beginPath();ctx.arc(x,y,rad,0,6.283);ctx.fill();
-      }
-    }
-    var g=ctx.createLinearGradient(0,H*.35,0,H*.7);
-    g.addColorStop(0,"rgba(16,36,25,0)");g.addColorStop(.5,"rgba(227,236,221,"+(0.05+0.03*Math.sin(t*.0004))+")");g.addColorStop(1,"rgba(16,36,25,0)");
-    ctx.fillStyle=g;ctx.fillRect(0,H*.35,W,H*.35);
+  /* products with SVG tins */
+  var P=[
+    {g:"BOP",n:"Morning Ridge",d:"Brisk and malty. Our everyday tea, made for milk.",p:9.5,tin:"#1E3A2B",acc:"#F4A63C"},
+    {g:"FBOP",n:"Honey Slope",d:"Rounder and sweeter, with a note of honey.",p:11,tin:"#5A2E14",acc:"#F4C77A"},
+    {g:"OP1",n:"Long Leaf",d:"Light, floral and bright. Best drunk plain.",p:12.5,tin:"#E3ECDD",acc:"#2F5A3D",dark:true},
+    {g:"Silver Tips",n:"Cloud Tips",d:"Rare buds only, dried in the sun. Pale and sweet.",p:24,tin:"#C9CFC6",acc:"#7A5A1E",dark:true}
+  ];
+  function tin(t){
+    var ink=t.dark?"#0F1A14":"#E3ECDD";
+    return '<svg viewBox="0 0 160 200" aria-hidden="true"><defs><linearGradient id="g'+t.g.replace(/\W/g,'')+'" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".3" stop-color="#fff" stop-opacity=".12"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient></defs>'+
+      '<rect x="20" y="30" width="120" height="160" rx="10" fill="'+t.tin+'"/>'+
+      '<rect x="16" y="18" width="128" height="26" rx="8" fill="'+t.acc+'"/>'+
+      '<circle cx="80" cy="92" r="26" fill="none" stroke="'+t.acc+'" stroke-width="2"/>'+
+      '<path d="M60 102l8-9 5 5 6-9 13 13" stroke="'+t.acc+'" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>'+
+      '<path d="M82 88c-4 1-6 5-5 9 4-1 6-5 5-9z" fill="'+t.acc+'"/>'+
+      '<text x="80" y="140" text-anchor="middle" font-family="Anybody,Arial Narrow,sans-serif" font-weight="800" font-size="13" letter-spacing="2" fill="'+ink+'">ELLA RIDGE</text>'+
+      '<text x="80" y="158" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" letter-spacing="1.5" fill="'+t.acc+'">'+t.g.toUpperCase()+' · 100 G</text>'+
+      '<rect x="20" y="30" width="120" height="160" rx="10" fill="url(#g'+t.g.replace(/\W/g,'')+')"/></svg>';
   }
-  size();addEventListener("resize",function(){size();draw(performance.now())});
-  if(reduce){draw(0)}else{(function loop(t){draw(t);requestAnimationFrame(loop)})(0)}
+  var bg=["radial-gradient(circle at 50% 35%,#24402f,#0c160f)","radial-gradient(circle at 50% 35%,#4a2a14,#140c07)","radial-gradient(circle at 50% 35%,#2c3a30,#0c140f)","radial-gradient(circle at 50% 35%,#3a3a2a,#11120c)"];
+  $("shopGrid").innerHTML=P.map(function(t,i){
+    return '<article class="t prod rv" style="--d:'+(i*.08)+'s"><div class="tin" style="background:'+bg[i]+'">'+tin(t)+'</div><div class="meta"><span class="grade">'+t.g+'</span><h3>'+t.n+'</h3><p>'+t.d+'</p><div class="buy"><div><strong>£'+t.p.toFixed(2)+'</strong><small>100 g tin · ~40 cups</small></div><button class="add" type="button" data-i="'+i+'" aria-label="Add '+t.n+' to basket">Add</button></div></div></article>';
+  }).join('');
+
+  var n=0,toast=$("toast"),tt;
+  function say(m){toast.textContent=m;toast.classList.add("show");clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove("show")},2400)}
+  $("shopGrid").addEventListener("click",function(e){
+    var b=e.target.closest(".add");if(!b)return;
+    n++;$("count").textContent=n;$("basket").setAttribute("aria-label","Basket, "+n+(n===1?" item":" items"));
+    b.textContent="Added";b.classList.add("ok");setTimeout(function(){b.textContent="Add";b.classList.remove("ok")},1400);
+    say(P[b.dataset.i].n+" added. This is a concept, so checkout is off.");
+  });
+  $("basket").addEventListener("click",function(){say(n?"You have "+n+" tin"+(n>1?"s":"")+" in your basket. Checkout is off in this concept.":"Your basket is empty.")});
+
+  /* mobile menu */
+  var mb=$("menu"),sh=$("sheet");
+  function setM(o){sh.hidden=!o;mb.setAttribute("aria-expanded",String(o));mb.setAttribute("aria-label",o?"Close menu":"Open menu")}
+  mb.addEventListener("click",function(){setM(sh.hidden)});
+  sh.addEventListener("click",function(e){if(e.target.tagName==="A")setM(false)});
+
+  /* tile spotlight */
+  document.querySelectorAll(".t").forEach(function(t){t.addEventListener("pointermove",function(e){var r=t.getBoundingClientRect();t.style.setProperty("--mx",(e.clientX-r.left)+"px");t.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+
+  /* reveal */
+  var els=document.querySelectorAll(".rv");
+  if(reduce||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")})}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{rootMargin:"0px 0px -10% 0px"});els.forEach(function(e){io.observe(e)})}
 
   /* brew timer */
   var G=[
@@ -418,37 +532,22 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
   function hex(h){return[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]}
   function mix(a,b,k){a=hex(a);b=hex(b);return"rgb("+a.map(function(v,i){return Math.round(v+(b[i]-v)*k)}).join(",")+")"}
   function fmt(s){return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
-  function render(){
-    var k=1-left/G[cur].s;
-    $("time").textContent=fmt(left);
-    $("prog").style.strokeDashoffset=String(C*(1-k));
-    $("s0").setAttribute("stop-color",mix(START[0],G[cur].end[0],k));
-    $("s1").setAttribute("stop-color",mix(START[1],G[cur].end[1],k));
-  }
+  function render(){var k=1-left/G[cur].s;$("time").textContent=fmt(left);$("prog").style.strokeDashoffset=String(C*(1-k));$("s0").setAttribute("stop-color",mix(START[0],G[cur].end[0],k));$("s1").setAttribute("stop-color",mix(START[1],G[cur].end[1],k))}
   function stop(){clearInterval(tm);tm=null;$("start").textContent="Start steeping";$("cup").classList.remove("steeping")}
   function reset(){stop();left=G[cur].s;$("note").textContent="";render()}
-  document.querySelectorAll(".grades button").forEach(function(b){
-    b.addEventListener("click",function(){
-      cur=+b.dataset.g;
-      document.querySelectorAll(".grades button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});
-      var g=G[cur];$("gname").textContent=g.n;$("temp").textContent=g.t;$("dose").textContent=g.d;$("cupd").textContent=g.c;reset();
-    });
-  });
+  document.querySelectorAll(".grades button").forEach(function(b){b.addEventListener("click",function(){cur=+b.dataset.g;document.querySelectorAll(".grades button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});var g=G[cur];$("gname").textContent=g.n;$("temp").textContent=g.t;$("dose").textContent=g.d;$("cupd").textContent=g.c;reset()})});
   $("start").addEventListener("click",function(){
     if(tm){stop();$("note").textContent="Paused.";return}
     if(left<=0)left=G[cur].s;
     $("start").textContent="Pause";$("note").textContent="Steeping. Watch the colour deepen.";$("cup").classList.add("steeping");
-    tm=setInterval(function(){left--;render();if(left<=0){stop();$("note").textContent="Ready. Lift the leaves out now.";}},1000);
+    tm=setInterval(function(){left--;render();if(left<=0){stop();$("note").textContent="Ready. Lift the leaves out now."}},1000);
   });
   $("reset").addEventListener("click",reset);
   render();
 
   /* club form */
-  $("f").addEventListener("submit",function(e){
-    e.preventDefault();var v=$("email").value.trim();
-    $("msg").textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?"You're in. Your first tin ships with the next lot.":"That email doesn't look right. Try name@example.com.";
-  });
+  $("f").addEventListener("submit",function(e){e.preventDefault();var v=$("email").value.trim();$("msg").textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?"Thanks. This is a concept, so nothing was sent.":"That email doesn't look right. Try name@example.com."});
 })();
 </script>
-
-</body></html>
+</body>
+</html>
