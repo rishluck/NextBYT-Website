@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Ella Ridge Tea | Single-estate tea from the Uva highlands</title>
 <meta name="description" content="Ella Ridge Tea: hand-plucked, single-estate Ceylon tea grown at 1,840 m in the Uva highlands of Sri Lanka. A website design concept by NextByt.">
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3B5vrZKNMqVk9bRo3R0ZiatjblW/6c0be85f-f913-4c01-940d-e7b38a5e2778.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -48,7 +48,7 @@ p{margin:0}
 header{position:sticky;top:0;z-index:50;background:rgba(8,16,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .hdr{display:flex;align-items:center;gap:24px;min-height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:42px;height:42px}
+.brand img{width:42px;height:42px;border-radius:50%}
 .brand b{display:block;white-space:nowrap;font:800 19px/1 var(--f-display);font-variation-settings:"wdth" 125;letter-spacing:.04em;text-transform:uppercase}
 .brand small{display:block;font:500 9.5px/1 var(--f-mono);letter-spacing:.22em;color:var(--leaf);margin-top:5px;text-transform:uppercase}
 nav.main{display:flex;gap:4px;margin:0 auto}
@@ -118,7 +118,7 @@ section.s{padding-block:clamp(80px,10vw,130px) 0}
 .prod{display:flex;flex-direction:column;gap:14px;padding:14px}
 .tin{border-radius:18px;aspect-ratio:1/1.05;display:grid;place-items:center;overflow:hidden;position:relative}
 .tin svg{width:62%;height:auto;filter:drop-shadow(0 26px 24px rgba(0,0,0,.5));transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.prod:hover .tin svg{transform:translateY(-8px) rotate(-2deg)}
+.tin.photo{background:#0c140f}.tin.photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.prod:hover .tin.photo img{transform:scale(1.05)}.prod:hover .tin svg{transform:translateY(-8px) rotate(-2deg)}
 .prod .meta{padding:0 6px 6px;display:flex;flex-direction:column;gap:6px;flex:1}
 .prod .grade{font:500 11px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
 .prod h3{font-size:24px;font-weight:800;font-variation-settings:"wdth" 92}
@@ -268,7 +268,7 @@ footer{margin-top:clamp(80px,10vw,130px);border-top:1px solid var(--line);paddin
 <header>
   <div class="wrap hdr">
     <a class="brand" href="#top" aria-label="Ella Ridge Tea, home">
-      <img src="logo.svg" alt="" width="42" height="42">
+      <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3B5vrZKNMqVk9bRo3R0ZiatjblW/6c0be85f-f913-4c01-940d-e7b38a5e2778.png" alt="" width="42" height="42">
       <span><b>Ella Ridge</b><small>Tea · Uva Highlands</small></span>
     </a>
     <nav class="main" aria-label="Main">
@@ -454,7 +454,7 @@ footer{margin-top:clamp(80px,10vw,130px);border-top:1px solid var(--line);paddin
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <a class="brand" href="#top"><img src="logo.svg" alt="" width="42" height="42"><span><b>Ella Ridge</b><small>Tea · Uva Highlands</small></span></a>
+        <a class="brand" href="#top"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3B5vrZKNMqVk9bRo3R0ZiatjblW/6c0be85f-f913-4c01-940d-e7b38a5e2778.png" alt="" width="42" height="42"><span><b>Ella Ridge</b><small>Tea · Uva Highlands</small></span></a>
         <p>Single-estate Ceylon tea, plucked by hand at 1,840 m and sent straight from the ridge.</p>
       </div>
       <div><h4>Shop</h4><ul><li><a href="#shop">All teas</a></li><li><a href="#club">Ridge Club</a></li><li><a href="#shop">Gift tins</a></li></ul></div>
@@ -475,10 +475,10 @@ footer{margin-top:clamp(80px,10vw,130px);border-top:1px solid var(--line);paddin
 
   /* products with SVG tins */
   var P=[
-    {g:"BOP",n:"Morning Ridge",d:"Brisk and malty. Our everyday tea, made for milk.",p:9.5,tin:"#1E3A2B",acc:"#F4A63C"},
-    {g:"FBOP",n:"Honey Slope",d:"Rounder and sweeter, with a note of honey.",p:11,tin:"#5A2E14",acc:"#F4C77A"},
-    {g:"OP1",n:"Long Leaf",d:"Light, floral and bright. Best drunk plain.",p:12.5,tin:"#E3ECDD",acc:"#2F5A3D",dark:true},
-    {g:"Silver Tips",n:"Cloud Tips",d:"Rare buds only, dried in the sun. Pale and sweet.",p:24,tin:"#C9CFC6",acc:"#7A5A1E",dark:true}
+    {g:"BOP",n:"Morning Ridge",img:"https://d2ol7oe51mr4n9.cloudfront.net/user_3B5vrZKNMqVk9bRo3R0ZiatjblW/243de7d6-2ade-4774-9518-619712e3fc64.webp",d:"Brisk and malty. Our everyday tea, made for milk.",p:9.5,tin:"#1E3A2B",acc:"#F4A63C"},
+    {g:"FBOP",n:"Honey Slope",img:"https://d2ol7oe51mr4n9.cloudfront.net/user_3B5vrZKNMqVk9bRo3R0ZiatjblW/cfabe835-a2ba-4aa5-b153-7cee59591373.webp",d:"Rounder and sweeter, with a note of honey.",p:11,tin:"#5A2E14",acc:"#F4C77A"},
+    {g:"OP1",n:"Long Leaf",img:"https://d2ol7oe51mr4n9.cloudfront.net/user_3B5vrZKNMqVk9bRo3R0ZiatjblW/8d0b1e85-52b5-42ce-9580-25192f70559c.webp",d:"Light, floral and bright. Best drunk plain.",p:12.5,tin:"#E3ECDD",acc:"#2F5A3D",dark:true},
+    {g:"Silver Tips",n:"Cloud Tips",img:"https://d2ol7oe51mr4n9.cloudfront.net/user_3B5vrZKNMqVk9bRo3R0ZiatjblW/1e0cc90c-5c73-471a-ab39-5748b80f9bb3.webp",d:"Rare buds only, dried in the sun. Pale and sweet.",p:24,tin:"#C9CFC6",acc:"#7A5A1E",dark:true}
   ];
   function tin(t){
     var ink=t.dark?"#0F1A14":"#E3ECDD";
@@ -494,7 +494,7 @@ footer{margin-top:clamp(80px,10vw,130px);border-top:1px solid var(--line);paddin
   }
   var bg=["radial-gradient(circle at 50% 35%,#24402f,#0c160f)","radial-gradient(circle at 50% 35%,#4a2a14,#140c07)","radial-gradient(circle at 50% 35%,#2c3a30,#0c140f)","radial-gradient(circle at 50% 35%,#3a3a2a,#11120c)"];
   $("shopGrid").innerHTML=P.map(function(t,i){
-    return '<article class="t prod rv" style="--d:'+(i*.08)+'s"><div class="tin" style="background:'+bg[i]+'">'+tin(t)+'</div><div class="meta"><span class="grade">'+t.g+'</span><h3>'+t.n+'</h3><p>'+t.d+'</p><div class="buy"><div><strong>£'+t.p.toFixed(2)+'</strong><small>100 g tin · ~40 cups</small></div><button class="add" type="button" data-i="'+i+'" aria-label="Add '+t.n+' to basket">Add</button></div></div></article>';
+    return '<article class="t prod rv" style="--d:'+(i*.08)+'s"><div class="tin photo"><img src="'+t.img+'" alt="Ella Ridge '+t.n+' '+t.g+' tea tin" width="820" height="820" loading="lazy" decoding="async"></div><div class="meta"><span class="grade">'+t.g+'</span><h3>'+t.n+'</h3><p>'+t.d+'</p><div class="buy"><div><strong>£'+t.p.toFixed(2)+'</strong><small>100 g tin · ~40 cups</small></div><button class="add" type="button" data-i="'+i+'" aria-label="Add '+t.n+' to basket">Add</button></div></div></article>';
   }).join('');
 
   var n=0,toast=$("toast"),tt;
